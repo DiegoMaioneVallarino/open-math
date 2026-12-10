@@ -124,3 +124,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.8
 35 ring and field scenes; 255 total. Modular arithmetic, ideals, quotients, prime fields, F4, polynomial operations and quadratic extensions. Core checks: 17795 parameter combinations; test-rings.cjs checks finite arithmetic. No browser or Manim verification.
+
+## v0.33.9
+30 multilinear algebra scenes; finite tensors, duality, bilinear forms and exterior products.
