@@ -280,3 +280,12 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.60 — Derived algebraic geometry
 35 entries in five families using R=k[x], A=R/(x^m), B=R/(x^n). Computes the two-term tensor of a free resolution and its homology dimensions. No general derived scheme engine.
+
+### v0.33.61
+35 finite noncommutative geometry entries: ordered shears, commutators, clock/shift phases, finite torus relation and cycle Laplacian spectra. Five shared templates; no general spectral triple engine.
+
+## v0.33.61
+35 parameterized noncommutative geometry entries: shears, commutators, matrix units, rational clock-shift phases and two-point spectral distance. Finite introductory models, not a general spectral triple engine.
+
+## v0.33.62
+30 introductory motives entries: projective Tate decompositions, Betti realization, finite field counts, Kunneth products and weight shifts. Examples only, not a general motive engine. Target expanded to 3333 entries.

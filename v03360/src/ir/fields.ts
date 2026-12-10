@@ -1,0 +1,10 @@
+export type P=[number,number];
+export type Field=(x:number,y:number)=>P;
+export type Scalar=(x:number,y:number)=>number;
+export const fields={rotation:(x:number,y:number):P=>[-y,x],source:(x:number,y:number):P=>[x,y],sink:(x:number,y:number):P=>[-x,-y],saddle:(x:number,y:number):P=>[x,-y]};
+export const scalars={bowl:(x:number,y:number)=>x*x+y*y,saddle:(x:number,y:number)=>x*x-y*y,wave:(x:number,y:number)=>Math.sin(x)*Math.cos(y)};
+export function gradient(f:Scalar,x:number,y:number,h=1e-4):P{return [(f(x+h,y)-f(x-h,y))/(2*h),(f(x,y+h)-f(x,y-h))/(2*h)]}
+export function differential(f:Field,x:number,y:number,h=1e-4){const a=f(x+h,y),b=f(x-h,y),c=f(x,y+h),d=f(x,y-h);return {divergence:(a[0]-b[0]+c[1]-d[1])/(2*h),curl:(a[1]-b[1]-c[0]+d[0])/(2*h)}}
+export function advance(f:Field,p:P,h:number):P{const add=(a:P,b:P,s:number):P=>[a[0]+b[0]*s,a[1]+b[1]*s];const a=f(...p),b=f(...add(p,a,h/2)),c=f(...add(p,b,h/2)),d=f(...add(p,c,h));return [p[0]+h*(a[0]+2*b[0]+2*c[0]+d[0])/6,p[1]+h*(a[1]+2*b[1]+2*c[1]+d[1])/6]}
+export function trajectory(f:Field,p:P,h=.025,n=240,bound=4):P[]{if(!Number.isInteger(n)||n<0||n>10000||!Number.isFinite(h)||!Number.isFinite(bound)||bound<=0||!p.every(Number.isFinite))throw Error('Invalid integration');const out=[p];for(let i=0;i<n;i++){const q=advance(f,p,h);if(!q.every(v=>Number.isFinite(v)&&Math.abs(v)<=bound))break;out.push(q);p=q}return out}
+export function contours(f:Scalar,level:number,n=40):[P,P][]{if(!Number.isInteger(n)||n<2||n>200)throw Error('Invalid resolution');const out:[P,P][]=[];for(let i=0;i<n;i++)for(let j=0;j<n;j++){const x=-3+6*i/n,y=-3+6*j/n,d=6/n;const p:P[]=[[x,y],[x+d,y],[x+d,y+d],[x,y+d]];const v=p.map(q=>f(...q)-level);const hits:P[]=[];for(let k=0;k<4;k++){const l=(k+1)%4;if((v[k]>=0)!==(v[l]>=0)){const t=v[k]/(v[k]-v[l]);hits.push([p[k][0]+t*(p[l][0]-p[k][0]),p[k][1]+t*(p[l][1]-p[k][1])])}}if(hits.length===2)out.push([hits[0],hits[1]]);if(hits.length===4){const same=(f(x+d/2,y+d/2)>=level)===(v[0]>=0);out.push(same?[hits[0],hits[1]]:[hits[0],hits[3]],same?[hits[2],hits[3]]:[hits[1],hits[2]])}}return out}

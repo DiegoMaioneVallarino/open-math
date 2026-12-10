@@ -1,0 +1,9 @@
+export type Point=[number,number];
+function bounded(n:number,min:number,max:number){if(!Number.isFinite(n)||n<min||n>max)throw Error('Invalid parameter');return n}
+function integer(n:number,min:number,max:number){bounded(n,min,max);if(!Number.isInteger(n))throw Error('Expected integer');return n}
+export function logistic(r:number,x:number){return bounded(r,0,4)*bounded(x,0,1)*(1-x)}
+export function orbit(r:number,x:number,n:number){integer(n,0,10000);bounded(r,0,4);bounded(x,0,1);const a=[x];for(let i=0;i<n;i++)a.push(logistic(r,a[i]));return a}
+export function bifurcation(columns=240,burn=200,keep=48):Point[]{integer(columns,2,1000);integer(burn,0,2000);integer(keep,1,200);const out:Point[]=[];for(let i=0;i<columns;i++){const r=2.5+1.5*i/(columns-1),a=orbit(r,.317,burn+keep);for(const x of a.slice(-keep))out.push([r,x])}return out}
+export function escape(z:Point,c:Point,limit:number){integer(limit,1,1000);if(![...z,...c].every(Number.isFinite))throw Error('Invalid complex point');let [x,y]=z,k=0;while(k<limit&&x*x+y*y<=4){const a=x*x-y*y+c[0];y=2*x*y+c[1];x=a;k++}return k}
+export function fractal(kind:'mandelbrot'|'julia',size:number,limit:number,center:Point=[-.5,0],span=3,c:Point=[-.8,.156]){integer(size,8,512);bounded(span,1e-9,10);const pixels=new Uint16Array(size*size);for(let j=0;j<size;j++)for(let i=0;i<size;i++){const p:Point=[center[0]+span*((i+.5)/size-.5),center[1]+span*(.5-(j+.5)/size)];pixels[j*size+i]=kind==='mandelbrot'?escape([0,0],p,limit):escape(p,c,limit)}return pixels}
+export function sierpinski(depth:number):Point[][]{integer(depth,0,8);const mid=(a:Point,b:Point):Point=>[(a[0]+b[0])/2,(a[1]+b[1])/2];let triangles:Point[][]=[[[0,1],[-1,-1],[1,-1]]];for(let i=0;i<depth;i++)triangles=triangles.flatMap(([a,b,c])=>{const ab=mid(a,b),bc=mid(b,c),ca=mid(c,a);return [[a,ab,ca],[ab,b,bc],[ca,bc,c]]});return triangles}

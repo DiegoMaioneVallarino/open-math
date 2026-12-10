@@ -1,0 +1,3 @@
+import type {Shape} from '../ir/scene';
+import {shapePoints} from '../ir/geometry';
+export default function GeometryShape({o,selected=false}:{o:Shape;selected?:boolean}){const w=selected ? .055 : .035;if(o.kind==='group')return null;if(o.kind==='point')return <circle cx={o.at[0]} cy={-o.at[1]} r={o.radius} fill={o.color}/>;if(o.kind==='label')return <text x={o.at[0]} y={-o.at[1]} fontSize=".24" textAnchor="middle" fill={o.color}>{o.text}</text>;const closed=o.kind==='polygon'||o.kind==='region'||o.kind==='circle'||o.kind==='ellipse'||(o.kind==='path'&&o.closed);return <path d={shapePoints(o).map(([x,y],i)=>`${i?'L':'M'}${x} ${-y}`).join(' ')+(closed?'Z':'')} stroke={o.color} strokeWidth={w} fill={closed?o.color+'18':'none'}/>}
