@@ -163,3 +163,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.21 — Functional Analysis
 30 scenes: norms, Banach and Hilbert examples, projections, finite-dimensional operators, duality, spectra and compact diagonal truncations. Finite illustrations, not formal proofs.
+
+## v0.33.22 — Harmonic Analysis
+35 parametric scenes: Fourier series, DFT and inverse, convolution, kernels and wavelets. Finite examples and normalized plots; no general symbolic transform. Atlas: 770 entries.
