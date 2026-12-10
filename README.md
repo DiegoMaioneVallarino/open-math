@@ -373,3 +373,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.90 Gaussian integers
 45 finite parametric scenes; Gaussian norm, multiplication, associates, divisibility, prime classification, rational prime splitting, Euclidean division and gcd. Fixed viewport and schematic representations; no general factorization engine.
+
+## v0.33.91
+45 complex algebraic geometry scenes: real slices, projective charts, discriminants, singularities, tangent lines, local intersection orders and rational parametrizations. No general complex variety solver.
