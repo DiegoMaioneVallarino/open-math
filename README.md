@@ -271,3 +271,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.57 — Sheaf theory
 45 parameterized entries: discrete integer-valued function sheaf, restrictions, overlap compatibility, unique gluing, germs and stalks. Finite discrete examples only, not a general sheaf engine.
+
+### v0.33.58 — Algebraic schemes
+45 parameterized entries: finite cyclic spectra, principal opens, localizations, nilradicals and a finite window of Spec Z. No general scheme engine.
