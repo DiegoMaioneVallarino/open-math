@@ -226,3 +226,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.42 — Representation theory
 45 finite examples across cyclic rotations, dihedral reflections, complex characters and regular permutation representations. Five shared visual templates with varying group orders. Approved atlas target: 2800 entries, including multiplicative structures v0.33.66–73.
+
+## v0.33.43
+40 parameterized Lie representation entries: circle weights, opposite weights, unipotent and split diagonal flows, exponential rotations. Five templates, eight variants each. No general representation decomposition or adjoint representation engine.

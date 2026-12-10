@@ -1,0 +1,14 @@
+import {drawing,blue,green,yellow,gray,type Entry} from './registry';
+import type {Point} from '../ir/scene';
+export function weight(m:number,t:number):Point{return [Math.cos(m*t),Math.sin(m*t)]}
+export function rotate(p:Point,t:number):Point{const [c,s]=weight(1,t);return [c*p[0]-s*p[1],s*p[0]+c*p[1]]}
+export function shear(p:Point,t:number):Point{return [p[0]+t*p[1],p[1]]}
+export function diagonal(p:Point,t:number):Point{return [Math.exp(t)*p[0],Math.exp(-t)*p[1]]}
+export const lieRepresentations:Entry[]=[];
+function add(title:string,area:string,m:number,kind:number){lieRepresentations.push({id:`lie-representation-${lieRepresentations.length+1}`,field:'Advanced structural mathematics',area:'Lie representations / '+area,topic:area,title,description:'Parameterized example of a continuous representation; vary its group parameter.',parameters:[{id:'k',label:'Group parameter',min:0,max:24,initial:5}],build:({k})=>{const d=drawing(),t=k*Math.PI/12;let formula='';const curve=(f:(a:number)=>Point,color:string)=>{for(let j=0;j<96;j++)d.line(f(j*Math.PI/48),f((j+1)*Math.PI/48),color)};
+if(kind===0){curve(a=>[2*Math.cos(a),2*Math.sin(a)],gray);const [x,y]=weight(m,t);d.line([0,0],[2*x,2*y],yellow);d.point([2*x,2*y],yellow);d.line([0,0],[2,0],blue);formula=`\\rho_${m}(e^{it})=e^{i${m}t},\\quad t=${k}\\pi/12`;}
+else if(kind===1){for(const w of [m,-m]){const off=w===m?-2.5:2.5;curve(a=>[off+1.5*Math.cos(a),1.5*Math.sin(a)],gray);const [x,y]=weight(w,t);d.line([off,0],[off+1.5*x,1.5*y],yellow);d.point([off+1.5*x,1.5*y],green);d.label([off,-2],`weight ${w}`)}formula=`\\rho(t)=\\operatorname{diag}(e^{i${m}t},e^{-i${m}t})`;}
+else if(kind===2||kind===3){const u=(k-12)/12*m/4;const map=(p:Point)=>kind===2?shear(p,u):diagonal(p,u);for(let j=-3;j<=3;j++){const a=j/3;d.line([a,-1],[a,1],gray);d.line([-1,a],[1,a],gray);d.line(map([a,-1]),map([a,1]),blue);d.line(map([-1,a]),map([1,a]),green)}d.point(map([.5,.5]),yellow);formula=kind===2?`\\rho(t)=\\begin{pmatrix}1&t\\\\0&1\\end{pmatrix},\\quad t=${u.toFixed(2)}`:`\\rho(t)=\\operatorname{diag}(e^t,e^{-t}),\\quad t=${u.toFixed(2)}`;}
+else {const a=m*t;const p=rotate([1.6,0],a);const q=rotate([0,1.6],a);curve(x=>[1.6*Math.cos(x),1.6*Math.sin(x)],gray);d.line([0,0],p,blue);d.line([0,0],q,green);d.point(p,yellow);d.point(q,green);d.line([-3,-2],[3,-2],gray);d.point([-3+6*k/24,-2],yellow);d.label([0,-2.5],'one-parameter subgroup');formula=`\\rho(t)=\\exp(t${m}J),\\quad J=\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}`;}
+return {objects:d.objects,formula}}})}
+for(let m=1;m<=8;m++){add(`Circle character of weight ${m}`,'Circle weights',m,0);add(`Opposite weights ±${m}`,'Weight decomposition',m,1);add(`Unipotent flow scale ${m}`,'Unipotent representations',m,2);add(`Split diagonal flow scale ${m}`,'Diagonal representations',m,3);add(`Infinitesimal rotation generator ${m}J`,'Exponential representations',m,4)}
