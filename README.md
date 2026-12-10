@@ -199,3 +199,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.33 — Ordinary differential equations
 40 entries: 10 scalar solutions, 10 slope fields, 10 system trajectories and 10 numerical method examples. Reusable Euler, midpoint and RK4 integrators. Fixed examples, discrete parameters, no adaptive solver or formal verification. Phase field arrows represent unscaled coordinates; trajectories may be normalized independently. Nonautonomous fields show t=0 arrows. Numerical convergence examples vary step count rather than estimating convergence order.
+
+## v0.33.34 — Partial Differential Equations
+40 scenes: 22 spatial profiles, 13 scalar fields and 5 finite difference experiments. Heat, wave and periodic upwind solvers. Heat modes use diffusivity 1/pi²; Gaussian uses diffusivity 1. Core strict compilation, 26561 parameter combinations, 182 PDE checks. Full browser build not tested.
