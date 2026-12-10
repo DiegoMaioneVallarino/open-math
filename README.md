@@ -310,3 +310,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.69 — Chinese Remainder Decomposition
 35 parameterized entries across seven families. Exact finite CRT reconstruction, coordinate multiplication, idempotents and unit groups. Large table view shows selected row only. No general factorization engine.
+
+### v0.33.70 — Arithmetic Semigroups & Monoids
+40 parameterized scenes: finite multiplication tables, functional graphs, principal ideals, nilpotency, and immediate preimages. No general semigroup classifier.
