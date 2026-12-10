@@ -208,3 +208,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.36
 35 optimization examples: objectives, algorithms, constraints and multiobjective search.
+
+### v0.33.37 — Numerical analysis
+35 finite numerical experiments: roots, interpolation, quadrature, differences, linear systems and precision.
