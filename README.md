@@ -253,3 +253,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.51
 40 parameterized applied category examples: Petri transfers, series and parallel resistors, relational joins, affine process composition. Concrete models, not a general categorical engine.
+
+## v0.33.52
+45 parameterized advanced homology scenes: finite chain complexes, exactness, free cyclic resolutions, Tor and Ext over Z. No general derived functor engine.

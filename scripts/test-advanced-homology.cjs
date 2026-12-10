@@ -1,0 +1,1 @@
+const assert=require('node:assert/strict');const {cyclicDerived}=require(process.argv[2]+'/atlas/advancedHomology.js');let count=0;for(let m=1;m<=30;m++)for(let n=1;n<=30;n++){const a=cyclicDerived(m,n);assert.equal(a.kernel.length,a.tor);assert.equal(a.image.length*a.ext,n);assert.equal(a.tor*a.image.length,n);count+=3;}console.log(count+' derived cyclic checks passed');
