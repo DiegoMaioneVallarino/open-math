@@ -238,3 +238,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.46
 40 finite Set scenes: products, coproducts, pullbacks, equalizers and Yoneda evaluation. Illustrative examples, not a general category or natural transformation checker.
+
+### v0.33.47
+45 finite examples of currying, evaluation, list monads and environment comonads. Five parameterized templates; no general categorical proof engine.
