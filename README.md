@@ -106,3 +106,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.2 — Set theory
 25 additional parametric scenes, combined catalog and area filter. Finite membership masks, set operations, De Morgan laws, power sets, Cartesian products, cardinality, finite prefixes of infinite bijections and Cantor diagonalization, partitions, quotient sets and divisibility order. Infinite examples are finite illustrations, not formal proofs. Shared renderer and exports retained.
+
+## v0.33.3
+25 escenas de lógica clásica, tablas de verdad, cuantificadores finitos e inferencias.

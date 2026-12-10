@@ -1,3 +1,4 @@
+import {logic} from './logic';
 import {arithmetic} from './arithmetic';
 import {setTheory} from './setTheory';
-export const catalog=[...arithmetic,...setTheory];
+export const catalog=[...arithmetic,...setTheory,...logic];
