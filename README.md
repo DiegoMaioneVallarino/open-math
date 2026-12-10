@@ -142,3 +142,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.14 — Geometría algebraica
 30 escenas (465 acumuladas): ceros polinómicos, singularidades, parametrización, cúbicas, suma elíptica, cartas proyectivas, superficies y puntos sobre cuerpos finitos. Contornos aproximados por marching squares; los ceros aislados y factores repetidos requieren tratamiento específico. Proyección fija, no CAS ni solver general. 19769 combinaciones estructuralmente validadas.
+
+### v0.33.15 — Cálculo diferencial
+40 escenas de límites, continuidad, derivación, reglas, teoremas, Taylor, optimización y métodos numéricos. Ejemplos acotados; no constituye un demostrador formal.
