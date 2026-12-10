@@ -145,3 +145,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.15 — Cálculo diferencial
 40 escenas de límites, continuidad, derivación, reglas, teoremas, Taylor, optimización y métodos numéricos. Ejemplos acotados; no constituye un demostrador formal.
+
+## v0.33.16 — Cálculo integral
+40 escenas nuevas, 545 acumuladas. Cuadratura, acumulación, técnicas, integrales impropias, volúmenes y aplicaciones. Proyecciones 2D y funciones predefinidas. Pruebas: scripts/test-integral.cjs y scripts/test-atlas.cjs sobre núcleo compilado.
