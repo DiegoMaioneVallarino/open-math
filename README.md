@@ -136,3 +136,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.12 — Geometría diferencial
 45 escenas: curvas, Frenet, superficies, geometría esférica y formas diferenciales. Proyección fija, ejemplos específicos, no solver general.
+
+## v0.33.13 — Geometría no euclidiana
+30 escenas nuevas (435 acumuladas): disco de Poincaré, geodésicas, distancia, isometrías de Möbius, modelos de Klein y semiplano, esfera y geometría proyectiva introductoria. Abanico casi ideal, no teselación global. Proyecciones fijas y ejemplos acotados; no motor general de geometría proyectiva. Validación: 19619 combinaciones y 603 comprobaciones numéricas. Build React y navegador no verificados.
