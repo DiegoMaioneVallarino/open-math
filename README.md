@@ -295,3 +295,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.64 — Proof theory
 45 parameterized scenes; typed implicational/conjunction proof terms, staged diagrams and projection reduction example. No general proof search or cut elimination engine.
+
+## v0.33.65 — Homotopy Type Theory
+50 introductory parameterized scenes: identity paths, composition, inverse cancellation, finite equivalence transport, planar path homotopies. These are illustrative models, not a HoTT kernel or a proof of univalence. Roadmap target: 4983 entries, including 33 approved reasoning modules (1650 entries); Lean import, interactive discovery, strategy encyclopedia, proof comparison and Syntaxtral laboratory are planned.
