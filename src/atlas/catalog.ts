@@ -1,4 +1,5 @@
+import {functionsRelations} from './functionsRelations';
 import {logic} from './logic';
 import {arithmetic} from './arithmetic';
 import {setTheory} from './setTheory';
-export const catalog=[...arithmetic,...setTheory,...logic];
+export const catalog=[...arithmetic,...setTheory,...logic,...functionsRelations];
