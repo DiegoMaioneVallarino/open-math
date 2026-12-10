@@ -289,3 +289,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.62
 30 introductory motives entries: projective Tate decompositions, Betti realization, finite field counts, Kunneth products and weight shifts. Examples only, not a general motive engine. Target expanded to 3333 entries.
+
+### v0.33.63 — Model theory
+45 finite relational examples in five families: relations, axiom satisfaction, quantifier witnesses, homomorphisms and induced substructures. No general first-order parser or infinite-model decision procedure. Atlas: 2365 entries.
