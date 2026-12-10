@@ -313,3 +313,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.70 — Arithmetic Semigroups & Monoids
 40 parameterized scenes: finite multiplication tables, functional graphs, principal ideals, nilpotency, and immediate preimages. No general semigroup classifier.
+
+### v0.33.71
+45 quadratic residue and reciprocity scenes; exact finite prime-field computations. Nine families, five prime variants each. No formal proof checker.
