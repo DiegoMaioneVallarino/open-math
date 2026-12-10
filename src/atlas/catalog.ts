@@ -1,3 +1,4 @@
+import {euclidean} from "./euclidean";
 import {multilinear} from './multilinear';
 import {ringsFields} from './ringsFields';
 import {groupTheory} from './groupTheory';
@@ -7,4 +8,4 @@ import {functionsRelations} from './functionsRelations';
 import {logic} from './logic';
 import {arithmetic} from './arithmetic';
 import {setTheory} from './setTheory';
-export const catalog=[...arithmetic,...setTheory,...logic,...functionsRelations,...elementaryAlgebra,...linearAlgebra,...groupTheory,...ringsFields,...multilinear];
+export const catalog=[...arithmetic,...setTheory,...logic,...functionsRelations,...elementaryAlgebra,...linearAlgebra,...groupTheory,...ringsFields,...multilinear,...euclidean];
