@@ -262,3 +262,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.54
 40 derived-category entries: split complexes over F2, acyclic stabilization, cones of maps with zero differentials, shifts and schematic cone triangles. No general localization engine.
+
+### v0.33.55 — Spectral sequences
+35 parameterized entries using split filtered complexes over F2. Independent differential pairs disappear after their filtration-drop page; one permanent generator remains. Not a general spectral sequence calculator.
