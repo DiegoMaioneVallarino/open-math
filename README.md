@@ -382,3 +382,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.93
 43 Several Complex Variables entries; 3626 total. Explicit real slices, Hartogs figure, polynomial examples and positive Levi forms. No general SCV solver.
+
+## v0.33.94 — Prime Distribution Geometry
+50 parameterized scenes; finite sieve, gaps, residue counts, Ulam spiral and numerical integral from 2. No asymptotic certification.
