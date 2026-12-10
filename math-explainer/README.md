@@ -17,3 +17,12 @@ Independent six-second timeline with deterministic sampling of the scene paramet
 
 ## v0.6 — Semantic Events
 Five semantic events with stable IDs, timestamps, pedagogical intent and visual navigation. Selecting a chapter pauses playback and samples the same timeline. Direct manipulation detaches playback as before. Event definitions are local and specialized to the quadratic explanation.
+
+## v0.7 — Interactive Integration
+Selector de explicaciones: Derivada / Integral. Arrastra los extremos amarillos y la tarjeta de subdivisiones horizontalmente; elige izquierda, centro o derecha. La escena usa f(x)=x²/2, intervalo ordenado y hasta 128 rectángulos. La integral exacta y el error se calculan independientemente. Cinco eventos y reproducción de seis segundos. La escena integral tiene su propio reloj y vista fija; la generalización del motor y la cámara quedan pendientes. Cambiar de explicación reinicia su estado.
+
+## v0.8 — Representaciones vinculadas
+Nueva escena Relaciones: función cuadrática y derivada con abscisa compartida, tangente y proyecciones. Arrastra cualquiera de los puntos o usa las flechas del teclado. Las escenas anteriores se conservan. La nueva escena usa cámara y coeficientes fijos; cambiar de escena reinicia su estado. No requiere dependencias adicionales.
+
+## v0.9 — Parametric explanations
+The linked and integral scenes share a typed function catalog with analytic derivatives and antiderivatives. Select quadratic, sine, cubic or exponential via visual cards. Switching preserves the current x or integration interval. Signed Riemann rectangles are supported. The original secant scene remains unchanged; arbitrary expression parsing and a serializable IR are future work.
