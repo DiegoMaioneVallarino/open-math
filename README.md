@@ -364,3 +364,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.87
 40 elliptic-function scenes: lattices, quotient, torus projection, truncated Weierstrass sums and modular translations. Finite approximations, not exact elliptic arithmetic.
+
+### v0.33.88 — Complex Dynamics
+45 parameterized scenes: quadratic orbits, Julia/Mandelbrot finite escape tests, Newton basins, fixed points, period-two orbit, critical orbits and real parameter bifurcation slice. Fractal grids use 29×29 cells; finite iteration is not proof of membership. Existing UI unchanged.
