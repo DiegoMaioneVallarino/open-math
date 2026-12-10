@@ -376,3 +376,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.91
 45 complex algebraic geometry scenes: real slices, projective charts, discriminants, singularities, tangent lines, local intersection orders and rational parametrizations. No general complex variety solver.
+
+## v0.33.92
+45 Hermitian and Kähler geometry scenes; explicit flat models and local Fubini–Study metric glyphs. No general manifold solver.
