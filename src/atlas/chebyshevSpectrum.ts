@@ -1,0 +1,17 @@
+import {drawing,blue,green,yellow,gray,type Entry} from './registry';
+import {chebyshev} from './primeNumberTheorem';
+export const ordinates=[14.1347251417,21.0220396388,25.0108575801,30.4248761259,32.9350615877,37.5861781588,40.9187190121,43.3270732809,48.0051508812,49.7738324777,52.9703214777,56.4462476971,59.3470440026,60.8317785246,65.1125440481,67.0798105295,69.5464017112,72.0671576745,75.7046906991,77.1448400689];
+export function zeroContribution(x:number,gamma:number){const a=gamma*Math.log(x);return -2*Math.sqrt(x)*(.5*Math.cos(a)+gamma*Math.sin(a))/(.25+gamma*gamma)}
+export function reconstruction(x:number,k:number){return x-logCorrection(x)+ordinates.slice(0,k).reduce((s,g)=>s+zeroContribution(x,g),0)}
+function logCorrection(x:number){return Math.log(2*Math.PI)+.5*Math.log1p(-1/(x*x))}
+const names=['Mangoldt weights','Prime power hierarchy','Chebyshev staircase','Higher prime power difference','Chebyshev error','Normalized error','Logarithmic coordinates','Single zero contribution','Zero superposition','Explicit formula reconstruction'];
+export const chebyshevSpectrum:Entry[]=names.flatMap((title,k)=>Array.from({length:5},(_,i)=>({id:`cheb-spectrum-${k}-${i}`,field:'Riemann Hypothesis Research Atlas',area:'Chebyshev & Von Mangoldt',topic:title,title:`${title} · ${i+1}`,description:'Finite arithmetic data and approximate contributions of known critical-line zeros; not certified error bounds.',parameters:[{id:'t',label:'Range / spectral terms',min:0,max:12,initial:6}],build:({t})=>{const n=80+40*i+10*t,{theta,psi}=chebyshev(n),d=drawing(),xs=Array.from({length:121},(_,j)=>2+(n-2)*j/120);let formula='';const plot=(series:number[][])=>{const lo=Math.min(0,...series.flat()),hi=Math.max(1,...series.flat()),Y=(v:number)=>-2.5+5*(v-lo)/(hi-lo);d.line([-4.5,Y(0)],[4.5,Y(0)],gray);series.forEach((a,h)=>{for(let j=1;j<a.length;j++)d.line([-4.5+9*(j-1)/(a.length-1),Y(a[j-1])],[-4.5+9*j/(a.length-1),Y(a[j])],[blue,green,yellow][h])})};
+if(k===0||k===1){for(let j=2;j<=n;j++){const v=psi[j]-psi[j-1];if(v>1e-9){const x=-4.5+9*j/n;d.line([x,-2.5],[x,-2.5+v*.8],theta[j]>theta[j-1]?blue:yellow);if(k===1&&theta[j]===theta[j-1])d.point([x,-2.5+v*.8],yellow,.07)}}formula=k===0?'Λ(n): prime powers weighted by log p':'Blue: primes; yellow: higher powers'}
+else if(k===2){for(let j=2;j<=n;j++){const x=-4.5+9*j/n,y=-2.5+5*psi[j]/(n+20),prev=-2.5+5*psi[j-1]/(n+20);d.line([x-9/n,prev],[x,prev],blue);d.line([x,prev],[x,y],blue)}d.line([-4.5,-2.5],[4.5,-2.5+5*n/(n+20)],green);formula='ψ(x) staircase vs x'}
+else if(k===3){plot([xs.map(x=>psi[Math.floor(x)]-theta[Math.floor(x)])]);formula='ψ(x) − θ(x)'}
+else if(k===4||k===5){plot([xs.map(x=>(psi[Math.floor(x)]-x)/(k===5?Math.sqrt(x):1))]);formula=k===4?'ψ(x) − x':'(ψ(x) − x)/√x'}
+else if(k===6){plot([xs.map((_,j)=>{const x=Math.exp(Math.log(2)+j/120*Math.log(n/2));return (psi[Math.floor(x)]-x)/Math.sqrt(x)})]);formula='Normalized error on log(x) axis'}
+else if(k===7){const g=ordinates[i];plot([xs.map(x=>zeroContribution(x,g))]);formula=`−2 Re(x^(1/2+iγ)/(1/2+iγ)), γ≈${g.toFixed(5)}`}
+else if(k===8){const count=1+i+t;plot([xs.map(x=>ordinates.slice(0,count).reduce((s,g)=>s+zeroContribution(x,g),0)),xs.map(x=>psi[Math.floor(x)]-x)]);formula=`${count} known zero pairs: truncated oscillations vs actual error`}
+else{const count=4+i+t;plot([xs.map(x=>psi[Math.floor(x)]),xs.map(x=>reconstruction(x,count)),xs]);formula=`ψ(x), truncated explicit formula (${count} pairs), x; jumps averaged in exact formula`}
+return {objects:d.objects,formula}}})));

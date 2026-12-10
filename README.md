@@ -391,3 +391,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.96
 50 Prime Number Theorem entries; finite Chebyshev sums, partial summation, real zeta pole approximation and proof dependency diagrams. No formal proof or certified numerical bounds.
+
+## v0.33.97
+50 Chebyshev and von Mangoldt scenes, including finite explicit-formula reconstructions with up to 20 approximate known zero pairs. Not certified numerical evidence or a proof of RH.
