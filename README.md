@@ -64,3 +64,6 @@ Declarative arithmetic/trigonometric expressions, bounded domains, curve and sur
 
 ## v0.21
 Vector and scalar field laboratory: finite differences, RK4 trajectories, sampled contours and draggable seeds. Test: compile src/ir/fields.ts with tsc to a CommonJS directory and run scripts/test-fields.cjs with that directory.
+
+## v0.22
+ComplexLab: arithmetic, grid deformation, domain coloring, roots of unity and draggable probe. SVG; no formal conformality verification.
