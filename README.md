@@ -157,3 +157,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.19
 45 escenas de análisis complejo: mapas, holomorfía, contornos, residuos, series y ramificación. Ejemplos numéricos, no pruebas formales.
+
+### v0.33.20 — Measure Theory
+30 scenes: interval measures, Cantor construction, finite measurable spaces, simple functions, convergence and product measures. Finite examples and numerical illustrations, not formal proofs.
