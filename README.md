@@ -259,3 +259,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.53
 50 parameterized homotopy scenes: paths, winding, disk contraction, annulus retraction and circle loops. Finite numerical examples, not a general homotopy solver.
+
+## v0.33.54
+40 derived-category entries: split complexes over F2, acyclic stabilization, cones of maps with zero differentials, shifts and schematic cone triangles. No general localization engine.
