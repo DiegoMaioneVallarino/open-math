@@ -130,3 +130,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.10 — Euclidean Geometry
 45 parametric scenes: triangle centers, circles, regular polygons, transformations and classical constructions. 330 atlas entries; 18,794 parameter combinations structurally validated. No browser or Manim verification.
+
+## v0.33.11
+30 analytic geometry scenes: coordinates, lines, conics and projected 3D surfaces.
