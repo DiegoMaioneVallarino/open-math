@@ -160,3 +160,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.20 — Measure Theory
 30 scenes: interval measures, Cantor construction, finite measurable spaces, simple functions, convergence and product measures. Finite examples and numerical illustrations, not formal proofs.
+
+### v0.33.21 — Functional Analysis
+30 scenes: norms, Banach and Hilbert examples, projections, finite-dimensional operators, duality, spectra and compact diagonal truncations. Finite illustrations, not formal proofs.
