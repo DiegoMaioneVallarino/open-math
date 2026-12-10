@@ -112,3 +112,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.4
 25 scenes for functions and relations: finite mappings, composition, inverses, fibers, relation properties and closures. Shared atlas now contains 100 entries. Finite examples only; no arbitrary relation editor or formal proof checker.
+
+## v0.33.5
+35 elementary algebra scenes: identities, equations, inequalities, polynomials and interpolation. Shared SVG renderer; sampled curves and discrete parameters.
