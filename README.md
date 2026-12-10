@@ -82,3 +82,6 @@ Logistic orbits, perturbation comparison, bifurcation diagram, Mandelbrot and Ju
 
 ## v0.27
 Finite-set morphisms, typed composition, identities, exhaustive commutativity checks with counterexamples, modular square and Cartesian product projections. CategoryLab preserves existing navigation. Core test: compile src/ir/category.ts with strict TypeScript and run scripts/test-category.cjs with output directory. Full browser build not verified.
+
+## v0.28
+Dense multidimensional arrays, indexing, slicing, axis permutation, outer product and diagonal contraction. TensorLab supports orders 0–4. Core tests: `tsc --strict --target es2022 --module commonjs --outDir /tmp/me028 src/ir/tensor.ts` then `node scripts/test-tensor.cjs /tmp/me028`.
