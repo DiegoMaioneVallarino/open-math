@@ -379,3 +379,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.92
 45 Hermitian and Kähler geometry scenes; explicit flat models and local Fubini–Study metric glyphs. No general manifold solver.
+
+## v0.33.93
+43 Several Complex Variables entries; 3626 total. Explicit real slices, Hartogs figure, polynomial examples and positive Levi forms. No general SCV solver.
