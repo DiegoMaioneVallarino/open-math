@@ -349,3 +349,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.82 — Complex Geometry
 40 parametrized scenes in eight families. Complex arithmetic, polar coordinates, conjugation, powers and roots. Existing interface unchanged.
+
+### v0.33.83
+45 complex function scenes: sampled grids, inversion, exponential, polynomial maps, Möbius maps, generalized circles, fixed points, composition and cross ratio. Finite viewport sampling omits poles and large jumps; no symbolic sphere model.
