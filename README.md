@@ -175,3 +175,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.25 — Knot theory and geometric topology
 30 entries: parametric knots and torus links, braid permutations and closures, surface meshes and Euler characteristic illustrations. Projected curves do not certify knot equivalence or crossing data. Surface genus illustrations are schematic. 
+
+## v0.33.26 — Combinatorics
+40 parametric scenes: counting, combinations, Pascal, lattice paths, Dyck paths, Ferrers diagrams, pigeonhole, inclusion-exclusion and generating functions. Finite examples; no general symbolic enumerator.
