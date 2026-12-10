@@ -334,3 +334,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.77
 40 exponential sum scenes: linear, quadratic, partial, cubic, Jacobi, Ramanujan, Kloosterman and magnitude comparisons. Finite numerical models, floating point tolerance. No formal proofs.
+
+### v0.33.78 — Arithmetic functions
+40 parameterized scenes: Euler, Möbius, Liouville, divisor counts, von Mangoldt, convolution, inversion and prime-power factorization. Positive integer inputs only; finite visual examples, not formal proofs.
