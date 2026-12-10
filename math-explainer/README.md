@@ -1,7 +1,13 @@
-# Math Explainer v0.1
-Node.js 20+ recommended. Run npm install, npm run dev. Build: npm run build.
-Drag yellow P along the parabola; drag cyan diamond vertically to change a. Pan background; wheel or pinch zoom. Arrow keys on focused handles are supported. Reset restores scene and camera.
-This is a local interaction prototype, not an AI or Manim integration. Scene parameters and operations are separated from rendering. No public database yet.
+# Math Explainer v0.3
 
-## v0.2
-P y Q controlan una secante y sus incrementos. Tangente hace coincidir ambos puntos; se muestra la derivada, no un cociente 0/0. El rombo azul conserva el control de curvatura. El grafo de dependencias y su resolución viven en core/dependencies.ts. No incluye IA ni Manim todavía.
+Run `npm install`, `npm run dev`, `npm run build`.
+
+- Drag purple vertex V to change h and k atomically.
+- Drag blue diamond vertically to change a, including zero and negative values.
+- P and Q retain their x coordinates during deformation. Secant and tangent update live.
+- Keyboard: arrows on focused handles. Wheel/pinch zoom; background drag pans.
+- a=0 is a constant function; V then denotes the translation anchor rather than a unique vertex.
+- No AI or Manim backend yet.
+
+## v0.4 — Flowfeel
+Magnetismo de P/Q a raíces reales, vértice, eje y y coincidencia. Captura a 12 px, liberación a 22 px; Alt desactiva el ajuste. Se conserva el offset de agarre para evitar saltos. Halo activo, indicadores contextuales y feedback al alcanzar límites de P/Q o a. Los límites son del explorador, no del dominio matemático.
