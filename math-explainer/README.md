@@ -14,3 +14,6 @@ Magnetismo de P/Q a raíces reales, vértice, eje y y coincidencia. Captura a 12
 
 ## v0.5 — Animation engine
 Independent six-second timeline with deterministic sampling of the scene parameter q, play/pause, seek and replay. Direct object manipulation detaches playback and preserves the current mathematical state. Camera navigation does not interrupt playback. Secant and increment visibility are sampled from the timeline. No Manim or AI backend yet.
+
+## v0.6 — Semantic Events
+Five semantic events with stable IDs, timestamps, pedagogical intent and visual navigation. Selecting a chapter pauses playback and samples the same timeline. Direct manipulation detaches playback as before. Event definitions are local and specialized to the quadratic explanation.

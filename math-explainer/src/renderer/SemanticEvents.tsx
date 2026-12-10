@@ -1,0 +1,5 @@
+import {events,eventAt} from '../animation/events';
+export function SemanticEvents({position,engaged,onSeek}:{position:number;engaged:boolean;onSeek:(t:number)=>void}){
+ const current=engaged?eventAt(position):null;
+ return <section className="semantic-events" aria-label="Acontecimientos matemáticos"><p aria-live="polite">{current?.intent??'Explora libremente o elige un acontecimiento.'}</p><div className="event-strip">{events.map((e,i)=><button key={e.id} className={current?.id===e.id?'event-selected':''} aria-current={current?.id===e.id?'step':undefined} onClick={()=>onSeek(e.time)}><svg viewBox="0 0 90 44" aria-hidden="true"><path d="M5 39H85M15 4V42" stroke="#444" fill="none"/><path d="M15 38Q50 38 78 5" stroke="#58c4dd" fill="none" strokeWidth="1.6"/>{i>=2&&<path d={i===4?'M25 44L85 14':i===3?'M24 44L85 8':'M24 44L82 2'} stroke="#ffff00" fill="none"/>}{i>=1&&<><circle cx="43" cy="30" r="2.7" fill="#ffff00"/><circle cx={i===4?43:i===3?52:70} cy={i===4?30:i===3?24:13} r="2.7" fill="#83c167"/></>}</svg><span>{e.label}</span></button>)}</div></section>
+}
