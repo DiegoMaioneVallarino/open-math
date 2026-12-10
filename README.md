@@ -73,3 +73,6 @@ TopologyLab: triangulated rectangle quotients, Euler characteristic, boundary ed
 
 ## v0.24
 Finite permutation groups, cyclic and dihedral generators, composition, inverse, cycles, Cayley tables, orbits and stabilizers. GroupLab uses discrete polygon actions; continuous animation and canonical scene integration remain pending. Core test: `tsc --strict --target es2020 --module commonjs --outDir /tmp/me024 src/ir/groups.ts` then `node scripts/test-groups.cjs /tmp/me024`.
+
+## v0.25
+Seeded probability engine, binomial/Galton, random walks, Monte Carlo pi, two-state Markov evolution and uniform sample means. Core tests: compile probability.ts to CommonJS and run scripts/test-probability.cjs with output directory. UI build not verified.
