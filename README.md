@@ -79,3 +79,6 @@ Seeded probability engine, binomial/Galton, random walks, Monte Carlo pi, two-st
 
 ## v0.26
 Logistic orbits, perturbation comparison, bifurcation diagram, Mandelbrot and Julia escape-time canvas, Sierpinski subdivision. Core tests: `tsc --strict --target es2022 --module commonjs --outDir /tmp/math026 src/ir/dynamics.ts` then `node scripts/test-dynamics.cjs /tmp/math026`.
+
+## v0.27
+Finite-set morphisms, typed composition, identities, exhaustive commutativity checks with counterexamples, modular square and Cartesian product projections. CategoryLab preserves existing navigation. Core test: compile src/ir/category.ts with strict TypeScript and run scripts/test-category.cjs with output directory. Full browser build not verified.
