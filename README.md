@@ -115,3 +115,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.5
 35 elementary algebra scenes: identities, equations, inequalities, polynomials and interpolation. Shared SVG renderer; sampled curves and discrete parameters.
+
+## v0.33.6
+50 escenas de álgebra lineal en R²: vectores, proyecciones, bases y retículas transformadas. SVD y espectral limitadas a matrices diagonales; no descomposición general.
