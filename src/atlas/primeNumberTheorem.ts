@@ -1,0 +1,17 @@
+import {drawing,blue,green,yellow,gray,type Entry} from './registry';
+import {sieve,counts,logarithmicIntegralFrom2} from './primeDistribution';
+export function chebyshev(n:number){const theta=Array(n+1).fill(0) as number[],psi=theta.slice();sieve(n).forEach((p,i)=>{if(!p)return;theta[i]=Math.log(i);for(let q=i;q<=n;q*=i)psi[q]=Math.log(i)});for(let i=1;i<=n;i++){theta[i]+=theta[i-1];psi[i]+=psi[i-1]}return {theta,psi}}
+export function partialSummation(n:number){const p=sieve(n),{theta}=chebyshev(n);let sum=theta[n]/Math.log(n);for(let k=2;k<n;k++)sum+=theta[k]*(1/Math.log(k)-1/Math.log(k+1));return sum}
+export function zetaPoleScaled(s:number,N=1000){let sum=0;for(let n=1;n<=N;n++)sum+=n**(-s);return (s-1)*sum+N**(1-s)}
+export function nonnegativeTrig(t:number){return 2*(1+Math.cos(t))**2}
+const names=['Asymptotic convergence','Logarithmic density','Chebyshev theta','Chebyshev psi','Prime power contribution','Partial summation','Approximation comparison','Zeta pole','Zero-free line proof ingredient','Analytic proof dependencies'];
+export const primeNumberTheorem:Entry[]=names.flatMap((title,k)=>Array.from({length:5},(_,i)=>({id:`pnt-${k}-${i}`,field:'Riemann Hypothesis Research Atlas',area:'Prime Number Theorem',topic:title,title:`${title} · ${i+1}`,description:'Finite numerical illustration or proof ingredient; not a proof of asymptotic convergence.',parameters:[{id:'t',label:'Range / step',min:0,max:12,initial:6}],build:({t})=>{const n=200*(i+1)+100*t,c=counts(n),{theta,psi}=chebyshev(n),d=drawing();let formula='';const xs=Array.from({length:101},(_,j)=>2+Math.floor((n-2)*j/100));const plot=(a:number[],b:number[]=[],e:number[]=[])=>{const lo=Math.min(0,...a,...b,...e),hi=Math.max(1,...a,...b,...e);const Y=(v:number)=>-2+4.5*(v-lo)/(hi-lo);d.line([-4.5,Y(0)],[4.5,Y(0)]);d.line([-4.5,-2],[-4.5,2.5]);[a,b,e].forEach((v,k)=>{for(let j=1;j<v.length;j++)d.line([-4.5+9*(j-1)/(v.length-1),Y(v[j-1])],[-4.5+9*j/(v.length-1),Y(v[j])],[blue,green,yellow][k])})};
+if(k===0){plot(xs.map(x=>c[x]*Math.log(x)/x),xs.map(()=>1));formula='π(x) log(x) / x → 1 (theorem)'}
+else if(k===1){plot(xs.map(x=>c[x]/x),xs.map(x=>1/Math.log(x)));formula='Cumulative density π(x)/x vs 1/log(x)'}
+else if(k===2||k===3){plot(xs.map(x=>(k===2?theta:psi)[x]),xs);formula=k===2?'θ(x) vs x':'ψ(x) vs x'}
+else if(k===4){plot(xs.map(x=>psi[x]-theta[x]));formula='ψ(x) − θ(x): higher prime powers'}
+else if(k===5){const a=theta[n]/Math.log(n),b=partialSummation(n)-a;plot([a,a],[a+b,a+b]);d.label([0,2.8],`Boundary ${a.toFixed(2)} + integral ${b.toFixed(2)}`);formula=`π(${n}) = ${partialSummation(n).toFixed(6)}`}
+else if(k===6){plot(xs.map(x=>c[x]),xs.map(x=>x/Math.log(x)),xs.map(logarithmicIntegralFrom2));formula='π(x), x/log(x), integral from 2'}
+else if(k===7){const s=0.01+(i+1)*.02+t*.01;plot(Array.from({length:101},(_,j)=>zetaPoleScaled(1+s+j*.01)),Array(101).fill(1));formula='(s−1)ζ(s) → 1; integral-tail approximation, real s > 1'}
+else if(k===8){plot(Array.from({length:101},(_,j)=>nonnegativeTrig(j*2*Math.PI/100+t*.1+i*.2)));formula='3 + 4 cos(u) + cos(2u) ≥ 0: zero-free line proof ingredient'}
+else{const labels=['Euler product','Continuation + pole','Zero-free line','Tauberian theorem','ψ(x) ~ x','π(x) ~ x/log(x)'];labels.forEach((l,j)=>{const y=2.5-j*.95;d.rect(-3.8,y-.3,7.6,.65,j<=Math.floor(t/2)?blue:gray);d.label([0,y],l);if(j<5)d.line([0,y-.3],[0,y-.6],yellow)});formula='Proof dependency sketch (not a formal proof)'}return {objects:d.objects,formula}}})));

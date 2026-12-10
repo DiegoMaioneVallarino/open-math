@@ -388,3 +388,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.95
 50 Riemann arithmetic scenes; finite Dirichlet sums at Re(s)=2. Run test-riemann-arithmetic.cjs after compiling atlas.
+
+## v0.33.96
+50 Prime Number Theorem entries; finite Chebyshev sums, partial summation, real zeta pole approximation and proof dependency diagrams. No formal proof or certified numerical bounds.
