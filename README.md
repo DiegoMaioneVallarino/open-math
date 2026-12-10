@@ -55,3 +55,6 @@ Independent graph model with validated references, nonnegative weighted edges, d
 
 ## v0.18
 Finite set operations, membership gestures, induced partitions, Cartesian products and finite function correspondences. Independent lab; no persistence or canonical scene integration yet.
+
+## v0.19 — Spatial Mathematics
+Independent numerical 3D mesh and camera engine; SVG projection, orbital pointer/keyboard controls, zoom, orthographic/perspective modes, cube, tetrahedron, sphere and saddle, vector projection onto a plane. SVG is a provisional dependency-free renderer; no depth buffer, clipping or Three.js integration yet.
