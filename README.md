@@ -256,3 +256,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.52
 45 parameterized advanced homology scenes: finite chain complexes, exactness, free cyclic resolutions, Tor and Ext over Z. No general derived functor engine.
+
+## v0.33.53
+50 parameterized homotopy scenes: paths, winding, disk contraction, annulus retraction and circle loops. Finite numerical examples, not a general homotopy solver.
