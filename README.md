@@ -343,3 +343,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.80 — Arithmetic Graphs & Spectral Structures
 35 parameterized entries: additive and multiplicative Cayley graphs, Paley graphs, divisibility, zero divisors, adjacency matrices and analytic circulant spectra. Finite examples only.
+
+## v0.33.81 — Multiplication Table Problem & Arithmetic Statistics
+33 parameterized entries: product tables, multiplicity histograms, density, collisions, missing products, growth and rectangular tables. Exact finite counts; no asymptotic estimator.
