@@ -214,3 +214,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.38 — Category theory
 45 entries: finite maps, schematic categorical diagrams, modular equalizers, pullbacks, coequalizers and compositions. Abstract diagrams are illustrative, not universal-property proofs; their size parameter is unused. Existing UI unchanged.
+
+### v0.33.39 — Homological algebra
+30 finite-dimensional F2 examples: chain complexes, ranks, exactness, homology and dual complexes. Shared matrix and adapted-basis renderings; no general derived functors or integer torsion. Existing UI unchanged.

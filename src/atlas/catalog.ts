@@ -1,3 +1,4 @@
+import {homologicalAlgebra} from "./homologicalAlgebra";
 import {categoryTheory} from "./categoryTheory";
 import {numericalAnalysis} from "./numericalAnalysis";
 import {optimization} from "./optimization";
@@ -36,4 +37,4 @@ import {functionsRelations} from './functionsRelations';
 import {logic} from './logic';
 import {arithmetic} from './arithmetic';
 import {setTheory} from './setTheory';
-export const catalog=[...arithmetic,...setTheory,...logic,...functionsRelations,...elementaryAlgebra,...linearAlgebra,...groupTheory,...ringsFields,...multilinear,...euclidean,...analytic,...differential,...nonEuclidean,...algebraicGeometry,...calculus,...integralCalculus,...multivariable,...realAnalysis,...complexAnalysis,...measureTheory,...functionalAnalysis,...harmonicAnalysis,...generalTopology,...algebraicTopology,...knotTheory,...combinatorics,...graphTheory,...numberTheory,...advancedNumberTheory,...probabilityTheory,...mathematicalStatistics,...stochasticProcesses,...ordinaryDifferential,...partialDifferential,...chaos,...optimization,...numericalAnalysis,...categoryTheory];
+export const catalog=[...arithmetic,...setTheory,...logic,...functionsRelations,...elementaryAlgebra,...linearAlgebra,...groupTheory,...ringsFields,...multilinear,...euclidean,...analytic,...differential,...nonEuclidean,...algebraicGeometry,...calculus,...integralCalculus,...multivariable,...realAnalysis,...complexAnalysis,...measureTheory,...functionalAnalysis,...harmonicAnalysis,...generalTopology,...algebraicTopology,...knotTheory,...combinatorics,...graphTheory,...numberTheory,...advancedNumberTheory,...probabilityTheory,...mathematicalStatistics,...stochasticProcesses,...ordinaryDifferential,...partialDifferential,...chaos,...optimization,...numericalAnalysis,...categoryTheory,...homologicalAlgebra];
