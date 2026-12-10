@@ -241,3 +241,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.47
 45 finite examples of currying, evaluation, list monads and environment comonads. Five parameterized templates; no general categorical proof engine.
+
+## v0.33.48
+45 parameterized entries: tensor vectors, symmetry, parallel composition, dual bases and metric enrichment. Finite illustrative models, not a general coherence checker.
