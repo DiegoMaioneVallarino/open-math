@@ -385,3 +385,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.94 — Prime Distribution Geometry
 50 parameterized scenes; finite sieve, gaps, residue counts, Ulam spiral and numerical integral from 2. No asymptotic certification.
+
+## v0.33.95
+50 Riemann arithmetic scenes; finite Dirichlet sums at Re(s)=2. Run test-riemann-arithmetic.cjs after compiling atlas.
