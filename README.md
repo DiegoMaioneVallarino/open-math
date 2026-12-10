@@ -370,3 +370,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.89
 50 parametric entries: finite Dirichlet sums, Euler products, eta continuation, positive-real gamma, stored zero samples and symmetry. Numerical illustrations only; no zero certification or general analytic continuation.
+
+### v0.33.90 Gaussian integers
+45 finite parametric scenes; Gaussian norm, multiplication, associates, divisibility, prime classification, rational prime splitting, Euclidean division and gcd. Fixed viewport and schematic representations; no general factorization engine.
