@@ -400,3 +400,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.99
 50 sieve scenes: inclusion-exclusion, wheels, residue constraints, finite density, Legendre phi, prime pairs and Mertens products. Finite models, not a proof of sieve bounds or RH.
+
+## v0.33.100 — Analytic Continuation
+50 entries: Taylor disks, eta, regularized zeta sums and schematic meromorphic structure. Finite approximations, not certified.
