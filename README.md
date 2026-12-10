@@ -58,3 +58,6 @@ Finite set operations, membership gestures, induced partitions, Cartesian produc
 
 ## v0.19 — Spatial Mathematics
 Independent numerical 3D mesh and camera engine; SVG projection, orbital pointer/keyboard controls, zoom, orthographic/perspective modes, cube, tetrahedron, sphere and saddle, vector projection onto a plane. SVG is a provisional dependency-free renderer; no depth buffer, clipping or Three.js integration yet.
+
+## v0.20 — Parametric Mathematics
+Declarative arithmetic/trigonometric expressions, bounded domains, curve and surface sampling, torus, Möbius strip, helix and Lissajous curve. Orbital SVG preview, parameter and resolution controls, progressive reveal. No arbitrary code evaluation. Presets only in UI; mesh seams are not welded, no GPU or formal topology verification.
