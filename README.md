@@ -52,3 +52,6 @@ Core tests: compile `tsc --strict --target es2022 --module commonjs --outDir /tm
 
 ## v0.17 Graph & Relation Engine
 Independent graph model with validated references, nonnegative weighted edges, directed/undirected traversal, BFS and Dijkstra, circular layout, draggable vertices and stepwise playback. Graphs are not yet embedded in the canonical scene IR; no graph editing or persistence in this lab yet.
+
+## v0.18
+Finite set operations, membership gestures, induced partitions, Cartesian products and finite function correspondences. Independent lab; no persistence or canonical scene integration yet.
