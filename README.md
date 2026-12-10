@@ -139,3 +139,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.13 — Geometría no euclidiana
 30 escenas nuevas (435 acumuladas): disco de Poincaré, geodésicas, distancia, isometrías de Möbius, modelos de Klein y semiplano, esfera y geometría proyectiva introductoria. Abanico casi ideal, no teselación global. Proyecciones fijas y ejemplos acotados; no motor general de geometría proyectiva. Validación: 19619 combinaciones y 603 comprobaciones numéricas. Build React y navegador no verificados.
+
+## v0.33.14 — Geometría algebraica
+30 escenas (465 acumuladas): ceros polinómicos, singularidades, parametrización, cúbicas, suma elíptica, cartas proyectivas, superficies y puntos sobre cuerpos finitos. Contornos aproximados por marching squares; los ceros aislados y factores repetidos requieren tratamiento específico. Proyección fija, no CAS ni solver general. 19769 combinaciones estructuralmente validadas.
