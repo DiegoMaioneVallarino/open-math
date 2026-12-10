@@ -247,3 +247,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.49 — Operads & PROPs
 35 parameterized scenes: arity, insertion, cyclic permutations, copying and parallel maps. Concrete finite models, not a general operad or PROP verifier.
+
+## v0.33.50
+45 finite-chain 2-category scenes: pointwise order, vertical/horizontal composition, identities and interchange. Five parameterized families. No general higher-category engine.
