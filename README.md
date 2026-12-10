@@ -352,3 +352,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.83
 45 complex function scenes: sampled grids, inversion, exponential, polynomial maps, Möbius maps, generalized circles, fixed points, composition and cross ratio. Finite viewport sampling omits poles and large jumps; no symbolic sphere model.
+
+### v0.33.84 — Holomorphy
+40 parametrized scenes: directional quotients, Cauchy–Riemann residuals, local Jacobians, conformality, branching and harmonic conjugates. Polynomial examples and antiholomorphic perturbations; sampled geometry, not symbolic verification.
