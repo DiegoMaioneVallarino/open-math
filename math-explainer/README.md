@@ -11,3 +11,6 @@ Run `npm install`, `npm run dev`, `npm run build`.
 
 ## v0.4 — Flowfeel
 Magnetismo de P/Q a raíces reales, vértice, eje y y coincidencia. Captura a 12 px, liberación a 22 px; Alt desactiva el ajuste. Se conserva el offset de agarre para evitar saltos. Halo activo, indicadores contextuales y feedback al alcanzar límites de P/Q o a. Los límites son del explorador, no del dominio matemático.
+
+## v0.5 — Animation engine
+Independent six-second timeline with deterministic sampling of the scene parameter q, play/pause, seek and replay. Direct object manipulation detaches playback and preserves the current mathematical state. Camera navigation does not interrupt playback. Secant and increment visibility are sampled from the timeline. No Manim or AI backend yet.
