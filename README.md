@@ -178,3 +178,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.26 — Combinatorics
 40 parametric scenes: counting, combinations, Pascal, lattice paths, Dyck paths, Ferrers diagrams, pigeonhole, inclusion-exclusion and generating functions. Finite examples; no general symbolic enumerator.
+
+## v0.33.27 — Graph Theory
+45 scenes: graph families, adjacency and incidence, BFS, connectivity, Euler trails, greedy coloring, spanning trees, planar examples, and max flow/min cut. Finite presets; no general planarity or Hamiltonicity solver.

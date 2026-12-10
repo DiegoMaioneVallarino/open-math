@@ -1,6 +1,6 @@
 {
   "name": "math-explainer",
-  "version": "0.33.26",
+  "version": "0.33.27",
   "type": "module",
   "scripts": {
     "dev": "vite",
