@@ -322,3 +322,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.73
 50 pattern mining scenes; finite fingerprints, collision energy, row equivalence, orders, idempotents and modulus comparison. Evidence is finite, not formal proof. Roadmap target 5276 scenes / 126 versions.
+
+## v0.33.74 — P-adic arithmetic
+40 finite scenes, five primes, eight families. Integer valuations, distances, truncated digits, residue trees and convergence. No arbitrary p-adic field arithmetic.
