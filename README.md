@@ -355,3 +355,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.84 — Holomorphy
 40 parametrized scenes: directional quotients, Cauchy–Riemann residuals, local Jacobians, conformality, branching and harmonic conjugates. Polynomial examples and antiholomorphic perturbations; sampled geometry, not symbolic verification.
+
+## v0.33.85
+45 complex integration scenes: contour quadrature, winding, residues, Laurent coefficient diagrams and isolated singularities. Numerical finite examples, not symbolic verification.
