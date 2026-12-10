@@ -1,0 +1,6 @@
+import {evaluate,validate,type Expr} from './symbolic';
+export type Model={id:string;revision:number;expression:Expr;parameters:Record<string,number>;x:number};
+export const initial:Model={id:'quadratic',revision:0,x:1,parameters:{a:0.5,b:0},expression:{id:'sum',kind:'op',op:'+',args:[{id:'product',kind:'op',op:'*',args:[{id:'a',kind:'symbol',name:'a'},{id:'power',kind:'op',op:'^',args:[{id:'x',kind:'symbol',name:'x'},{id:'two',kind:'number',value:2}]}]},{id:'b',kind:'symbol',name:'b'}]}};
+export type Edit={kind:'input';value:number}|{kind:'parameter';name:string;value:number};
+export function edit(m:Model,e:Edit):Model{if(!Number.isFinite(e.value)||Math.abs(e.value)>100)throw Error('Valor inválido');if(e.kind==='parameter'&&!Object.hasOwn(m.parameters,e.name))throw Error('Parámetro desconocido');return {...m,revision:m.revision+1,...(e.kind==='input'?{x:e.value}:{parameters:{...m.parameters,[e.name]:e.value}})}}
+export function derive(m:Model){validate(m.expression);const at=(x:number)=>{const y=evaluate(m.expression,{...m.parameters,x});return Number.isFinite(y)?y:null};return {id:m.id,revision:m.revision,point:{x:m.x,y:at(m.x)},samples:Array.from({length:121},(_,i)=>{const x=-3+i/20;return {x,y:at(x)}}),table:[-1,0,1].map(d=>({x:m.x+d,y:at(m.x+d)})),expression:m.expression}}

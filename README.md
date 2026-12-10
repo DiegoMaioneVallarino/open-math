@@ -85,3 +85,6 @@ Finite-set morphisms, typed composition, identities, exhaustive commutativity ch
 
 ## v0.28
 Dense multidimensional arrays, indexing, slicing, axis permutation, outer product and diagonal contraction. TensorLab supports orders 0–4. Core tests: `tsc --strict --target es2022 --module commonjs --outDir /tmp/me028 src/ir/tensor.ts` then `node scripts/test-tensor.cjs /tmp/me028`.
+
+## v0.29
+Shared expression model with stable identity, revisioned immutable edits and synchronized graph, AST and numeric table. Quadratic preset; not a general bidirectional adapter system. Test: compile src/ir/representation.ts with tsc --strict --target es2022 --module commonjs --outDir to a temporary directory, then run scripts/test-representation.cjs with the compiled module path.
