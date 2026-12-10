@@ -202,3 +202,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.34 — Partial Differential Equations
 40 scenes: 22 spatial profiles, 13 scalar fields and 5 finite difference experiments. Heat, wave and periodic upwind solvers. Heat modes use diffusivity 1/pi²; Gaussian uses diffusivity 1. Core strict compilation, 26561 parameter combinations, 182 PDE checks. Full browser build not tested.
+
+### v0.33.35
+40 finite numerical experiments in dynamical systems and chaos: logistic and tent maps, cobwebs, bifurcations, finite Lyapunov estimates, Lorenz, Rössler, Hénon and circle rotations. Fixed-step RK4, schematic projections; no rigorous chaos classification.
