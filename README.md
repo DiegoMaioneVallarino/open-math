@@ -184,3 +184,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.28 — Elementary number theory
 35 finite preset scenes, prime sieve, factorization, Euclidean algorithm, modular arithmetic, lattice equations and Pythagorean triples. No general symbolic Diophantine solver. Ulam spiral uses a fixed 81-point extent.
+
+## v0.33.29 — Analytic and algebraic number theory
+35 additional atlas entries (1030 total). Finite zeta sums only for Re(s)>1, Euler products, prime counting, arithmetic functions, Gaussian integers, quadratic embeddings and elliptic curves over prime fields. No analytic continuation or general algebraic number theory solver.

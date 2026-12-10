@@ -1,3 +1,4 @@
+import {advancedNumberTheory} from "./advancedNumberTheory";
 import {numberTheory} from "./numberTheory";
 import {graphTheory} from "./graphTheory";
 import {combinatorics} from "./combinatorics";
@@ -26,4 +27,4 @@ import {functionsRelations} from './functionsRelations';
 import {logic} from './logic';
 import {arithmetic} from './arithmetic';
 import {setTheory} from './setTheory';
-export const catalog=[...arithmetic,...setTheory,...logic,...functionsRelations,...elementaryAlgebra,...linearAlgebra,...groupTheory,...ringsFields,...multilinear,...euclidean,...analytic,...differential,...nonEuclidean,...algebraicGeometry,...calculus,...integralCalculus,...multivariable,...realAnalysis,...complexAnalysis,...measureTheory,...functionalAnalysis,...harmonicAnalysis,...generalTopology,...algebraicTopology,...knotTheory,...combinatorics,...graphTheory,...numberTheory];
+export const catalog=[...arithmetic,...setTheory,...logic,...functionsRelations,...elementaryAlgebra,...linearAlgebra,...groupTheory,...ringsFields,...multilinear,...euclidean,...analytic,...differential,...nonEuclidean,...algebraicGeometry,...calculus,...integralCalculus,...multivariable,...realAnalysis,...complexAnalysis,...measureTheory,...functionalAnalysis,...harmonicAnalysis,...generalTopology,...algebraicTopology,...knotTheory,...combinatorics,...graphTheory,...numberTheory,...advancedNumberTheory];
