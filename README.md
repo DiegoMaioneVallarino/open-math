@@ -325,3 +325,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.74 — P-adic arithmetic
 40 finite scenes, five primes, eight families. Integer valuations, distances, truncated digits, residue trees and convergence. No arbitrary p-adic field arithmetic.
+
+## v0.33.75
+35 finite field extension scenes over quadratic extensions; finite models only.
