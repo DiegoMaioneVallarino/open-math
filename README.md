@@ -94,3 +94,6 @@ Declarative stages with duration, formula, caption and scene operations. Compile
 
 ## v0.31
 Constraints: normalized orthogonality, segment length, point distance, summed polygon/circle area, atomic guarded operations and interactive perpendicular vectors. Numerical checks, not formal proofs. Polygon area assumes simple polygons.
+
+## v0.32
+Deterministic rectangular layout, semantic roles, anchors, collision avoidance, unplaced diagnostics and bounds fitting helper. LayoutLab demonstrates responsive placement; fixed box dimensions, no text measurement or general scene integration yet.
