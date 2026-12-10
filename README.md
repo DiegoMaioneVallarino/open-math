@@ -181,3 +181,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.27 — Graph Theory
 45 scenes: graph families, adjacency and incidence, BFS, connectivity, Euler trails, greedy coloring, spanning trees, planar examples, and max flow/min cut. Finite presets; no general planarity or Hamiltonicity solver.
+
+## v0.33.28 — Elementary number theory
+35 finite preset scenes, prime sieve, factorization, Euclidean algorithm, modular arithmetic, lattice equations and Pythagorean triples. No general symbolic Diophantine solver. Ulam spiral uses a fixed 81-point extent.
