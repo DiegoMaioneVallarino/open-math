@@ -298,3 +298,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.65 — Homotopy Type Theory
 50 introductory parameterized scenes: identity paths, composition, inverse cancellation, finite equivalence transport, planar path homotopies. These are illustrative models, not a HoTT kernel or a proof of univalence. Roadmap target: 4983 entries, including 33 approved reasoning modules (1650 entries); Lean import, interactive discovery, strategy encyclopedia, proof comparison and Syntaxtral laboratory are planned.
+
+### v0.33.66 — Multiplication tables
+40 parameterized entries in five families: ordinary products, modular residues, row periods, zero products and residue frequencies. Finite exact integer arithmetic; no general pattern mining yet.
