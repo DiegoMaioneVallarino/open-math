@@ -328,3 +328,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.75
 35 finite field extension scenes over quadratic extensions; finite models only.
+
+## v0.33.76
+35 higher power residue scenes: power maps, images, kernels, fibers, cosets, exponent comparisons and membership. Coset colors repeat for more than five cosets.
