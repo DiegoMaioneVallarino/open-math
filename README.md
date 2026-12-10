@@ -358,3 +358,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.85
 45 complex integration scenes: contour quadrature, winding, residues, Laurent coefficient diagrams and isolated singularities. Numerical finite examples, not symbolic verification.
+
+### v0.33.86 — Riemann surfaces
+50 parameterized scenes: root branches, finite-window logarithm and lifted-angle sheet projections, cuts, branch points, gluing, covering permutations, path lifting and continuation. These are schematic finite visual models, not a general Riemann surface engine. Catalog: 3313 entries.
