@@ -103,3 +103,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.1 — Mathematical Visual Atlas
 25 parametric arithmetic entries, searchable cards, shared canonical scene renderer, integer parameter playback, reset, JSON and static Manim export. The atlas registry is extensible; gestures currently use sliders, not direct manipulation. No formal proof verification or full animated Manim export for atlas entries yet.
+
+### v0.33.2 — Set theory
+25 additional parametric scenes, combined catalog and area filter. Finite membership masks, set operations, De Morgan laws, power sets, Cartesian products, cardinality, finite prefixes of infinite bijections and Cantor diagonalization, partitions, quotient sets and divisibility order. Infinite examples are finite illustrations, not formal proofs. Shared renderer and exports retained.
