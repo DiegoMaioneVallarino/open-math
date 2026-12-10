@@ -41,3 +41,8 @@ Open the declarative engine from the library. Three JSON scenes share one SVG re
 
 ## v0.14 — Geometric primitives
 Scene IR v1 remains compatible with previous scenes. Adds segment, infinite line, circle, ellipse, arc, angle marker, cubic Bézier, polygon, region and nested groups. Angles are radians in mathematical coordinates. Group translation applies to descendants; opacity multiplies along ancestry. Groups reject cycles, missing members and multiple parents. Bounds are conservative (null for unbounded lines). Geometry atlas in Scene Lab. Intersections, projections and reactive constraints are not yet implemented. Test: compile src/ir/scene.ts and src/scenes/examples.ts with tsc --strict --target es2022 --module commonjs --outDir to a temporary directory outside the project, then run node scripts/test-geometry.cjs with that absolute directory as argument.
+
+## v0.15 — Linear Algebra Lab
+Open Álgebra lineal from the library. Drag the two basis endpoints, choose a preset or edit a 2×2 matrix; interpolate from identity and compose rotations. The selected declarative scene is transformed from its original state. Conics and arcs are sampled paths; points and labels retain screen glyph size. Rank is numerical, and interpolation may pass through singular matrices. No general n-dimensional or symbolic matrix engine yet. Fixed conflicting geometry definitions and incompatible example records inherited from v0.14.
+
+Core tests: compile `tsc --strict --target es2022 --module commonjs --outDir /tmp/me015 src/ir/*.ts src/scenes/examples.ts` then run `node scripts/test-geometry.cjs /tmp/me015` and `node scripts/test-linear.cjs /tmp/me015`.
