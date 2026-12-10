@@ -220,3 +220,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.40 — Lie groups and Lie algebras
 35 entries: SO(2), SO(3), affine and matrix subgroups, so(3) brackets, exponential maps and a unit-quaternion circle slice. Fixed examples, projected geometry, not a general Lie algebra solver. SU(2) is represented only by a one-dimensional slice, not its full S³ geometry.
+
+## v0.33.41
+30 finite type theory scenes: finite cardinalities, dependent families, functions, propositions and constructors. Illustrative models, not a dependent type checker or proof kernel.
