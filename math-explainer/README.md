@@ -32,3 +32,6 @@ Catálogo estático de tres experiencias existentes, búsqueda sin distinción d
 
 ## v0.11 — Algebraic Flowfeel
 Fourth library lesson: linear equations, three presets, pointer drag to the right member, keyboard activation, undo and reset. Operations subtract the constant from both sides and divide both sides by the nonzero coefficient. Restricted to predefined linear equations; no arbitrary expression parser.
+
+## v0.12 — Experimentos
+Guardar variante captura los parámetros actuales de cualquiera de las cuatro escenas. Mis experimentos permite abrir, exportar, importar y eliminar variantes. JSON versionado y validado; almacenamiento local del navegador. Se recupera el estado matemático, no el reloj de reproducción ni los gestos activos. Las miniaturas son esquemáticas. 
