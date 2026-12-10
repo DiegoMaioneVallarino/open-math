@@ -88,3 +88,6 @@ Dense multidimensional arrays, indexing, slicing, axis permutation, outer produc
 
 ## v0.29
 Shared expression model with stable identity, revisioned immutable edits and synchronized graph, AST and numeric table. Quadratic preset; not a general bidirectional adapter system. Test: compile src/ir/representation.ts with tsc --strict --target es2022 --module commonjs --outDir to a temporary directory, then run scripts/test-representation.cjs with the compiled module path.
+
+## v0.30 — Explanation Composer
+Declarative stages with duration, formula, caption and scene operations. Compiles validated snapshots using the canonical scene IR; deterministic seeking and playback. Example: geometric square of a sum. Transitions are discrete, not interpolated. Core test: `tsc --strict --target es2022 --module commonjs --outDir /tmp/math030 src/ir/explanation.ts` then `node scripts/test-explanation.cjs /tmp/math030/explanation.js`.
