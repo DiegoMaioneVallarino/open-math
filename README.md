@@ -133,3 +133,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.11
 30 analytic geometry scenes: coordinates, lines, conics and projected 3D surfaces.
+
+## v0.33.12 — Geometría diferencial
+45 escenas: curvas, Frenet, superficies, geometría esférica y formas diferenciales. Proyección fija, ejemplos específicos, no solver general.
