@@ -196,3 +196,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.32 — Stochastic processes
 35 scenes; Brownian paths, geometric Brownian motion, Poisson arrivals, Markov chains, martingales and OU Euler approximation. Fixed examples; no general SDE solver.
+
+### v0.33.33 — Ordinary differential equations
+40 entries: 10 scalar solutions, 10 slope fields, 10 system trajectories and 10 numerical method examples. Reusable Euler, midpoint and RK4 integrators. Fixed examples, discrete parameters, no adaptive solver or formal verification. Phase field arrows represent unscaled coordinates; trajectories may be normalized independently. Nonautonomous fields show t=0 arrows. Numerical convergence examples vary step count rather than estimating convergence order.
