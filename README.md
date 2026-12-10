@@ -229,3 +229,9 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.43
 40 parameterized Lie representation entries: circle weights, opposite weights, unipotent and split diagonal flows, exponential rotations. Five templates, eight variants each. No general representation decomposition or adjoint representation engine.
+
+### v0.33.44
+40 finite associative algebra and module entries: matrix multiplication over F2, principal ideals, quotient modules, annihilators and cyclic group algebra convolution. Five shared templates; matrix examples reuse the same 2x2 algebra. No general module solver.
+
+## v0.33.45
+35 Clifford and Hopf examples (five parameterized families). Euclidean blade multiplication and cyclic group algebra structure maps. No general Hopf algebra solver.
