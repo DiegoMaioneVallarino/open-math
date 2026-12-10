@@ -367,3 +367,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.88 — Complex Dynamics
 45 parameterized scenes: quadratic orbits, Julia/Mandelbrot finite escape tests, Newton basins, fixed points, period-two orbit, critical orbits and real parameter bifurcation slice. Fractal grids use 29×29 cells; finite iteration is not proof of membership. Existing UI unchanged.
+
+## v0.33.89
+50 parametric entries: finite Dirichlet sums, Euler products, eta continuation, positive-real gamma, stored zero samples and symmetry. Numerical illustrations only; no zero certification or general analytic continuation.
