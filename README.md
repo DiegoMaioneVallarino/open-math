@@ -166,3 +166,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.22 — Harmonic Analysis
 35 parametric scenes: Fourier series, DFT and inverse, convolution, kernels and wavelets. Finite examples and normalized plots; no general symbolic transform. Atlas: 770 entries.
+
+### v0.33.23 — General Topology
+35 new scenes; finite topology validation, interior, closure, continuity and geometric examples. Finite illustrations are not general proofs.
