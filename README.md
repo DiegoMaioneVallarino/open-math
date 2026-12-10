@@ -118,3 +118,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.6
 50 escenas de álgebra lineal en R²: vectores, proyecciones, bases y retículas transformadas. SVD y espectral limitadas a matrices diagonales; no descomposición general.
+
+## v0.33.7
+35 finite group theory scenes: cyclic and dihedral groups, permutations, Cayley tables, actions, cyclic quotients and homomorphisms.
