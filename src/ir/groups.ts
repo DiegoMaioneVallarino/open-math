@@ -1,0 +1,12 @@
+export type Permutation=number[];
+export function validate(p:Permutation){if(!Array.isArray(p)||p.length<1||p.length>128||new Set(p).size!==p.length||p.some(x=>!Number.isInteger(x)||x<0||x>=p.length))throw Error('Invalid permutation');return p}
+export function identity(n:number):Permutation{if(!Number.isInteger(n)||n<1||n>128)throw Error('Invalid degree');return Array.from({length:n},(_,i)=>i)}
+export function compose(a:Permutation,b:Permutation):Permutation{validate(a);validate(b);if(a.length!==b.length)throw Error('Different degrees');return b.map(i=>a[i])}
+export function inverse(p:Permutation):Permutation{validate(p);const q=identity(p.length);p.forEach((v,i)=>q[v]=i);return q}
+export const key=(p:Permutation)=>p.join(',');
+export function closure(generators:Permutation[],limit=256):Permutation[]{if(!generators.length||!Number.isInteger(limit)||limit<1||limit>1024)throw Error('Invalid generators or limit');const n=validate(generators[0]).length;generators.forEach(p=>{if(validate(p).length!==n)throw Error('Different degrees')});const result=[identity(n)],seen=new Set([key(result[0])]);for(let i=0;i<result.length;i++)for(const g of generators){const p=compose(g,result[i]),k=key(p);if(!seen.has(k)){if(result.length>=limit)throw Error('Group size limit');seen.add(k);result.push(p)}}return result}
+export function polygonGroup(n:number,dihedral=true){if(!Number.isInteger(n)||n<3||n>24)throw Error('Invalid polygon');const e=identity(n),r=e.map(i=>(i+1)%n),s=e.map(i=>(n-i)%n);return {r,s,e,elements:closure(dihedral?[r,s]:[r])}}
+export function cayley(elements:Permutation[]){const lookup=new Map(elements.map((p,i)=>[key(validate(p)),i]));if(lookup.size!==elements.length)throw Error('Duplicate element');return elements.map(a=>elements.map(b=>{const i=lookup.get(key(compose(a,b)));if(i===undefined)throw Error('Not closed');return i}))}
+export function orbit(elements:Permutation[],point:number){if(!elements.length||!Number.isInteger(point)||point<0||point>=elements[0].length)throw Error('Invalid point');return [...new Set(elements.map(p=>validate(p)[point]))].sort((a,b)=>a-b)}
+export function stabilizer(elements:Permutation[],point:number){orbit(elements,point);return elements.filter(p=>p[point]===point)}
+export function cycles(p:Permutation){validate(p);const seen=new Set<number>(),out:number[][]=[];for(let i=0;i<p.length;i++){if(seen.has(i))continue;const c=[];let j=i;while(!seen.has(j)){seen.add(j);c.push(j);j=p[j]}out.push(c)}return out}

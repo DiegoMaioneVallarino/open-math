@@ -70,3 +70,6 @@ ComplexLab: arithmetic, grid deformation, domain coloring, roots of unity and dr
 
 ## v0.23
 TopologyLab: triangulated rectangle quotients, Euler characteristic, boundary edges, orientation of known surface types, radial deformation and fixed-endpoint homotopy. SVG preview; no general topology solver.
+
+## v0.24
+Finite permutation groups, cyclic and dihedral generators, composition, inverse, cycles, Cayley tables, orbits and stabilizers. GroupLab uses discrete polygon actions; continuous animation and canonical scene integration remain pending. Core test: `tsc --strict --target es2020 --module commonjs --outDir /tmp/me024 src/ir/groups.ts` then `node scripts/test-groups.cjs /tmp/me024`.
