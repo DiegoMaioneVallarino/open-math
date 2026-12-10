@@ -1,3 +1,4 @@
+import {realAnalysis} from "./realAnalysis";
 import {multivariable} from "./multivariable";
 import {integralCalculus} from "./integralCalculus";
 import {calculus} from "./calculus";
@@ -15,4 +16,4 @@ import {functionsRelations} from './functionsRelations';
 import {logic} from './logic';
 import {arithmetic} from './arithmetic';
 import {setTheory} from './setTheory';
-export const catalog=[...arithmetic,...setTheory,...logic,...functionsRelations,...elementaryAlgebra,...linearAlgebra,...groupTheory,...ringsFields,...multilinear,...euclidean,...analytic,...differential,...nonEuclidean,...algebraicGeometry,...calculus,...integralCalculus,...multivariable];
+export const catalog=[...arithmetic,...setTheory,...logic,...functionsRelations,...elementaryAlgebra,...linearAlgebra,...groupTheory,...ringsFields,...multilinear,...euclidean,...analytic,...differential,...nonEuclidean,...algebraicGeometry,...calculus,...integralCalculus,...multivariable,...realAnalysis];

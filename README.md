@@ -151,3 +151,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.17 — Cálculo multivariable y vectorial
 45 escenas nuevas: derivadas parciales, gradientes, Hessianos, integración múltiple, cambios de coordenadas, campos, flujo y circulación, Green, Gauss plano y Stokes. Ejemplos predefinidos con proyección fija; no demostraciones formales ni integración sobre dominios arbitrarios.
+
+### v0.33.18 — Real Analysis
+40 new entries (630 total): finite sequence and series samples, convergence of functions, order, compactness and continuity. These are illustrative finite examples, not formal proofs. Shared generators use discrete stages and fixed axes.
