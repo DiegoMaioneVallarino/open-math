@@ -340,3 +340,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.79
 35 sum-product scenes: five set families, seven views, ordered pair frequencies, energies and expansion. Finite positive integer examples, no general sum-product theorem prover.
+
+## v0.33.80 — Arithmetic Graphs & Spectral Structures
+35 parameterized entries: additive and multiplicative Cayley graphs, Paley graphs, divisibility, zero divisors, adjacency matrices and analytic circulant spectra. Finite examples only.
