@@ -67,3 +67,6 @@ Vector and scalar field laboratory: finite differences, RK4 trajectories, sample
 
 ## v0.22
 ComplexLab: arithmetic, grid deformation, domain coloring, roots of unity and draggable probe. SVG; no formal conformality verification.
+
+## v0.23
+TopologyLab: triangulated rectangle quotients, Euler characteristic, boundary edges, orientation of known surface types, radial deformation and fixed-endpoint homotopy. SVG preview; no general topology solver.
