@@ -235,3 +235,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.45
 35 Clifford and Hopf examples (five parameterized families). Euclidean blade multiplication and cyclic group algebra structure maps. No general Hopf algebra solver.
+
+### v0.33.46
+40 finite Set scenes: products, coproducts, pullbacks, equalizers and Yoneda evaluation. Illustrative examples, not a general category or natural transformation checker.
