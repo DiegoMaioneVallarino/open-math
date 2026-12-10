@@ -148,3 +148,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.16 — Cálculo integral
 40 escenas nuevas, 545 acumuladas. Cuadratura, acumulación, técnicas, integrales impropias, volúmenes y aplicaciones. Proyecciones 2D y funciones predefinidas. Pruebas: scripts/test-integral.cjs y scripts/test-atlas.cjs sobre núcleo compilado.
+
+### v0.33.17 — Cálculo multivariable y vectorial
+45 escenas nuevas: derivadas parciales, gradientes, Hessianos, integración múltiple, cambios de coordenadas, campos, flujo y circulación, Green, Gauss plano y Stokes. Ejemplos predefinidos con proyección fija; no demostraciones formales ni integración sobre dominios arbitrarios.
