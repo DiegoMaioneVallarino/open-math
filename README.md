@@ -223,3 +223,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.41
 30 finite type theory scenes: finite cardinalities, dependent families, functions, propositions and constructors. Illustrative models, not a dependent type checker or proof kernel.
+
+## v0.33.42 — Representation theory
+45 finite examples across cyclic rotations, dihedral reflections, complex characters and regular permutation representations. Five shared visual templates with varying group orders. Approved atlas target: 2800 entries, including multiplicative structures v0.33.66–73.
