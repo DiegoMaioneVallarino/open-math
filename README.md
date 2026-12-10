@@ -307,3 +307,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.68 — Primitive Roots & Multiplicative Orders
 40 parameterized scenes in five families: power cycles, orders, generators, discrete logs and exponent-indexed subgroup tables. Finite enumeration, not an efficient general discrete logarithm solver.
+
+## v0.33.69 — Chinese Remainder Decomposition
+35 parameterized entries across seven families. Exact finite CRT reconstruction, coordinate multiplication, idempotents and unit groups. Large table view shows selected row only. No general factorization engine.
