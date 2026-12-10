@@ -397,3 +397,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.98
 50 Dirichlet series and Euler product entries. Finite approximations, not certified analytic continuation or nonvanishing proofs.
+
+## v0.33.99
+50 sieve scenes: inclusion-exclusion, wheels, residue constraints, finite density, Legendre phi, prime pairs and Mertens products. Finite models, not a proof of sieve bounds or RH.

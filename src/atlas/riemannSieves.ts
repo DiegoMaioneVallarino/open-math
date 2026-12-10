@@ -1,0 +1,18 @@
+import {drawing,blue,green,yellow,gray,type Entry} from './registry';
+import {primes} from './riemannDirichlet';
+export const gcd=(a:number,b:number):number=>b?gcd(b,a%b):Math.abs(a);
+export const survivors=(N:number,ps:number[])=>Array.from({length:N},(_,i)=>i+1).filter(n=>ps.every(p=>n%p!==0));
+export function inclusion(N:number,ps:number[]):number{let s=0;for(let m=0;m<2**ps.length;m++){let q=1,k=0;ps.forEach((p,i)=>{if(m&(1<<i)){q*=p;k++}});s+=(-1)**k*Math.floor(N/q)}return s}
+export const density=(ps:number[])=>ps.reduce((a,p)=>a*(1-1/p),1);
+export const admissible=(p:number,h:number[])=>Array.from({length:p},(_,r)=>r).filter(r=>h.every(x=>(r+x)%p!==0));
+const names=['Eratosthenes sieve','Inclusion exclusion','Arithmetic wheels','Admissible residue classes','Multiplicative densities','Legendre phi','Prime pair sieve','Mertens product','Finite density discrepancy','Sieve survivors and composites'];
+export const riemannSieves:Entry[]=names.flatMap((title,k)=>Array.from({length:5},(_,i)=>({id:`rh-sieve-${k}-${i}`,field:'Riemann Hypothesis Research Atlas',area:'Sieve Theory & Arithmetic Estimates',topic:title,title:`${title} · ${i+1}`,description:'Finite combinatorial sieves; survival is not generally primality.',parameters:[{id:'t',label:'Sieve depth / sample size',min:0,max:12,initial:6}],build:({t})=>{const d=drawing(),N=60+i*30+t*10,ps=primes(30).slice(0,1+Math.floor(t/3)),S=new Set(survivors(N,ps)),P=new Set(primes(N));let formula='';const grid=(f:(n:number)=>string)=>{for(let n=1;n<=N;n++)d.point([-4.5+(n-1)%30*.3,2.5-Math.floor((n-1)/30)*.45],f(n),.1)};const graph=(a:number[],c=blue,m=Math.max(1,...a.map(Math.abs)))=>{for(let j=1;j<a.length;j++)d.line([-4+8*(j-1)/(a.length-1),2.4*a[j-1]/m],[-4+8*j/(a.length-1),2.4*a[j]/m],c)};
+if(k===0){grid(n=>n===1?gray:ps.includes(n)?yellow:S.has(n)?blue:gray);formula=`Sieve by ${ps.join(',')}; primes used retained`}
+else if(k===1){for(let m=0;m<2**ps.length;m++){let q=1,b=0;ps.forEach((p,j)=>{if(m&(1<<j)){q*=p;b++}});const x=-4+8*m/2**ps.length,v=Math.floor(N/q)/N*2;d.rect(x,b%2?-v:0,.18,v,b%2?green:blue)}formula=`Inclusion-exclusion: ${inclusion(N,ps)} survivors`}
+else if(k===2){const w=ps.slice(0,3),q=w.reduce((a,p)=>a*p,1);for(let r=0;r<q;r++){const a=2*Math.PI*r/q;d.point([2.5*Math.cos(a),2.5*Math.sin(a)],gcd(r,q)===1?yellow:gray,.08)}formula=`Wheel modulus ${q}; sample N=${N}`}
+else if(k===3){const p=primes(20)[i],h=[0,2+t%5],A=admissible(p,h);for(let r=0;r<p;r++){const a=2*Math.PI*r/p;d.point([2.4*Math.cos(a),2.4*Math.sin(a)],A.includes(r)?green:gray,.14);d.label([2.8*Math.cos(a),2.8*Math.sin(a)],String(r))}formula=`Allowed residues mod ${p}, shifts ${h.join(',')}: ${A.length}`}
+else if(k===4||k===5){const a=[N,...ps.map((_,j)=>survivors(N,ps.slice(0,j+1)).length)];graph(a,blue,N);graph([N,...ps.map((_,j)=>N*density(ps.slice(0,j+1)))],green,N);formula=`Legendre φ(${N},${ps.length})=${S.size}; predicted ${ (N*density(ps)).toFixed(2)}`}
+else if(k===6){const h=2+2*i;grid(n=>ps.every(p=>n%p!==0&&(n+h)%p!==0)?P.has(n)&&P.has(n+h)?yellow:blue:gray);formula=`Pair sieve shifts 0,${h}; yellow verified prime pairs`}
+else if(k===7){const p=primes(N);graph(p.map((q,j)=>density(p.slice(0,j+1))),blue);graph(p.map(q=>Math.exp(-.5772156649)/Math.log(q)),green);formula='Mertens product versus exp(-γ)/log p; asymptotic comparison'}
+else if(k===8){const a=Array.from({length:N},(_,j)=>survivors(j+1,ps).length-(j+1)*density(ps));graph(a);formula=`Finite discrepancy: count minus N·product(1−1/p)`}
+else{grid(n=>S.has(n)?P.has(n)?yellow:n===1?gray:green:gray);formula=`Survivors ${S.size}; green composite survivors, yellow primes; parity barrier not proved here`}return {objects:d.objects,formula}}})));
