@@ -29,3 +29,6 @@ The linked and integral scenes share a typed function catalog with analytic deri
 
 ## v0.10 — Biblioteca local
 Catálogo estático de tres experiencias existentes, búsqueda sin distinción de acentos, categorías, miniaturas SVG y navegación de retorno. La biblioteca es la pantalla inicial; volver a ella desmonta la escena y reinicia su estado al abrirla nuevamente. No incluye almacenamiento de experimentos ni publicación colectiva.
+
+## v0.11 — Algebraic Flowfeel
+Fourth library lesson: linear equations, three presets, pointer drag to the right member, keyboard activation, undo and reset. Operations subtract the constant from both sides and divide both sides by the nonzero coefficient. Restricted to predefined linear equations; no arbitrary expression parser.
