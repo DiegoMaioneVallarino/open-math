@@ -277,3 +277,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.59 — Topos theory
 40 parameterized entries: Set classifier, finite chain opens, Heyting implication, excluded middle and restriction. No general topos engine.
+
+## v0.33.60 — Derived algebraic geometry
+35 entries in five families using R=k[x], A=R/(x^m), B=R/(x^n). Computes the two-term tensor of a free resolution and its homology dimensions. No general derived scheme engine.
