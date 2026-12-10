@@ -26,3 +26,6 @@ Nueva escena Relaciones: función cuadrática y derivada con abscisa compartida,
 
 ## v0.9 — Parametric explanations
 The linked and integral scenes share a typed function catalog with analytic derivatives and antiderivatives. Select quadratic, sine, cubic or exponential via visual cards. Switching preserves the current x or integration interval. Signed Riemann rectangles are supported. The original secant scene remains unchanged; arbitrary expression parsing and a serializable IR are future work.
+
+## v0.10 — Biblioteca local
+Catálogo estático de tres experiencias existentes, búsqueda sin distinción de acentos, categorías, miniaturas SVG y navegación de retorno. La biblioteca es la pantalla inicial; volver a ella desmonta la escena y reinicia su estado al abrirla nuevamente. No incluye almacenamiento de experimentos ni publicación colectiva.
