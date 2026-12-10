@@ -319,3 +319,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.72 — Dirichlet Characters
 45 parameterized scenes over prime moduli 5, 7, 11, 13, 17. Complex characters, orthogonality, DFT and inverse DFT, Gauss sums. Floating-point complex arithmetic; not a formal proof or general composite-modulus character engine. Expanded atlas target: 5276 scenes / 126 versions.
+
+## v0.33.73
+50 pattern mining scenes; finite fingerprints, collision energy, row equivalence, orders, idempotents and modulus comparison. Evidence is finite, not formal proof. Roadmap target 5276 scenes / 126 versions.
