@@ -331,3 +331,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.76
 35 higher power residue scenes: power maps, images, kernels, fibers, cosets, exponent comparisons and membership. Coset colors repeat for more than five cosets.
+
+## v0.33.77
+40 exponential sum scenes: linear, quadratic, partial, cubic, Jacobi, Ramanujan, Kloosterman and magnitude comparisons. Finite numerical models, floating point tolerance. No formal proofs.
