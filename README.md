@@ -244,3 +244,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.48
 45 parameterized entries: tensor vectors, symmetry, parallel composition, dual bases and metric enrichment. Finite illustrative models, not a general coherence checker.
+
+### v0.33.49 — Operads & PROPs
+35 parameterized scenes: arity, insertion, cyclic permutations, copying and parallel maps. Concrete finite models, not a general operad or PROP verifier.
