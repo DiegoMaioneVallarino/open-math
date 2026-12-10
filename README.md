@@ -76,3 +76,6 @@ Finite permutation groups, cyclic and dihedral generators, composition, inverse,
 
 ## v0.25
 Seeded probability engine, binomial/Galton, random walks, Monte Carlo pi, two-state Markov evolution and uniform sample means. Core tests: compile probability.ts to CommonJS and run scripts/test-probability.cjs with output directory. UI build not verified.
+
+## v0.26
+Logistic orbits, perturbation comparison, bifurcation diagram, Mandelbrot and Julia escape-time canvas, Sierpinski subdivision. Core tests: `tsc --strict --target es2022 --module commonjs --outDir /tmp/math026 src/ir/dynamics.ts` then `node scripts/test-dynamics.cjs /tmp/math026`.
