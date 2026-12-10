@@ -394,3 +394,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.97
 50 Chebyshev and von Mangoldt scenes, including finite explicit-formula reconstructions with up to 20 approximate known zero pairs. Not certified numerical evidence or a proof of RH.
+
+## v0.33.98
+50 Dirichlet series and Euler product entries. Finite approximations, not certified analytic continuation or nonvanishing proofs.
