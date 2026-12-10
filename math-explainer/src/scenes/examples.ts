@@ -1,0 +1,5 @@
+import type {Scene,Shape,Point} from '../ir/scene';
+const path=(id:string,points:Point[],color='#58c4dd',closed=false):Shape=>({id,kind:'path',points,color,closed,opacity:1});
+const dot=(id:string,at:Point):Shape=>({id,kind:'point',at,radius:.09,color:'#ffff00',opacity:1});
+const label=(id:string,at:Point,text:string):Shape=>({id,kind:'label',at,text,color:'#ffffff',opacity:1});
+export const examples:Scene[]=[{version:1,id:'triangle',title:'Geometría euclidiana',objects:[path('triangle',[[-2,-1],[2,-1],[0,2]],'#58c4dd',true),dot('A',[-2,-1]),dot('B',[2,-1]),dot('C',[0,2]),label('title',[0,-2],'Triángulo ABC')]},{version:1,id:'network',title:'Relaciones discretas',objects:[path('ab',[[-2,1],[2,1]]),path('bc',[[2,1],[0,-2]]),path('ca',[[0,-2],[-2,1]]),dot('A',[-2,1]),dot('B',[2,1]),dot('C',[0,-2])]},{version:1,id:'spiral',title:'Curva paramétrica muestreada',objects:[path('spiral',Array.from({length:301},(_,i)=>{const t=i/300*6*Math.PI;return [t/7*Math.cos(t),t/7*Math.sin(t)]})),dot('origin',[0,0])]}];

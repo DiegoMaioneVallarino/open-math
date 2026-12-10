@@ -35,3 +35,6 @@ Fourth library lesson: linear equations, three presets, pointer drag to the righ
 
 ## v0.12 — Experimentos
 Guardar variante captura los parámetros actuales de cualquiera de las cuatro escenas. Mis experimentos permite abrir, exportar, importar y eliminar variantes. JSON versionado y validado; almacenamiento local del navegador. Se recupera el estado matemático, no el reloj de reproducción ni los gestos activos. Las miniaturas son esquemáticas. 
+
+## v0.13 — Scene IR
+Open the declarative engine from the library. Three JSON scenes share one SVG renderer. Drag objects or edit JSON and validate before applying. The versioned IR supports points, sampled paths and labels; atomic operations support add/remove/translate/opacity. Observation reports coordinate bounds (not rendered glyph bounds). Legacy lessons remain independent. No general symbolic verification, dependency propagation, animation timeline or AI adapter yet.
