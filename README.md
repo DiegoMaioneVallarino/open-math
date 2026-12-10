@@ -205,3 +205,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.35
 40 finite numerical experiments in dynamical systems and chaos: logistic and tent maps, cobwebs, bifurcations, finite Lyapunov estimates, Lorenz, Rössler, Hénon and circle rotations. Fixed-step RK4, schematic projections; no rigorous chaos classification.
+
+## v0.33.36
+35 optimization examples: objectives, algorithms, constraints and multiobjective search.
