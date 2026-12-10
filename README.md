@@ -304,3 +304,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.67 — Modular multiplicative groups
 45 parameterized entries: units, inverses, cyclic subgroups, cosets and Cayley tables. Finite examples only.
+
+### v0.33.68 — Primitive Roots & Multiplicative Orders
+40 parameterized scenes in five families: power cycles, orders, generators, discrete logs and exponent-indexed subgroup tables. Finite enumeration, not an efficient general discrete logarithm solver.
