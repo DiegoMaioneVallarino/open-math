@@ -190,3 +190,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.30 — Probability Theory
 40 probability scenes: discrete and continuous distributions, moments, events and seeded simulations. Density plots are clipped; event examples share a fixed conditional model. No general symbolic probability solver.
+
+### v0.33.31 — Mathematical Statistics
+35 additional scenes: descriptive statistics, regression, estimation, bootstrap and inference. Fixed seeded examples; no general data import or statistical test framework.
