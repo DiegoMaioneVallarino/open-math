@@ -187,3 +187,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ## v0.33.29 — Analytic and algebraic number theory
 35 additional atlas entries (1030 total). Finite zeta sums only for Re(s)>1, Euler products, prime counting, arithmetic functions, Gaussian integers, quadratic embeddings and elliptic curves over prime fields. No analytic continuation or general algebraic number theory solver.
+
+### v0.33.30 — Probability Theory
+40 probability scenes: discrete and continuous distributions, moments, events and seeded simulations. Density plots are clipped; event examples share a fixed conditional model. No general symbolic probability solver.
