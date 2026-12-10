@@ -169,3 +169,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.23 — General Topology
 35 new scenes; finite topology validation, interior, closure, continuity and geometric examples. Finite illustrations are not general proofs.
+
+### v0.33.24 — Algebraic topology
+40 atlas entries; finite simplicial closure, boundary matrices over F2, binary rank, Betti numbers and Euler characteristic. Homotopies and covering maps are predefined illustrations. The torus and sphere meshes are schematic projections, not embedded surface renderings.
