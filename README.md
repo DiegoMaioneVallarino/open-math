@@ -1,4 +1,43 @@
-# Math Explainer v0.1
-Node.js 20+ recommended. Run npm install, npm run dev. Build: npm run build.
-Drag yellow P along the parabola; drag cyan diamond vertically to change a. Pan background; wheel or pinch zoom. Arrow keys on focused handles are supported. Reset restores scene and camera.
-This is a local interaction prototype, not an AI or Manim integration. Scene parameters and operations are separated from rendering. No public database yet.
+# Math Explainer v0.3
+
+Run `npm install`, `npm run dev`, `npm run build`.
+
+- Drag purple vertex V to change h and k atomically.
+- Drag blue diamond vertically to change a, including zero and negative values.
+- P and Q retain their x coordinates during deformation. Secant and tangent update live.
+- Keyboard: arrows on focused handles. Wheel/pinch zoom; background drag pans.
+- a=0 is a constant function; V then denotes the translation anchor rather than a unique vertex.
+- No AI or Manim backend yet.
+
+## v0.4 — Flowfeel
+Magnetismo de P/Q a raíces reales, vértice, eje y y coincidencia. Captura a 12 px, liberación a 22 px; Alt desactiva el ajuste. Se conserva el offset de agarre para evitar saltos. Halo activo, indicadores contextuales y feedback al alcanzar límites de P/Q o a. Los límites son del explorador, no del dominio matemático.
+
+## v0.5 — Animation engine
+Independent six-second timeline with deterministic sampling of the scene parameter q, play/pause, seek and replay. Direct object manipulation detaches playback and preserves the current mathematical state. Camera navigation does not interrupt playback. Secant and increment visibility are sampled from the timeline. No Manim or AI backend yet.
+
+## v0.6 — Semantic Events
+Five semantic events with stable IDs, timestamps, pedagogical intent and visual navigation. Selecting a chapter pauses playback and samples the same timeline. Direct manipulation detaches playback as before. Event definitions are local and specialized to the quadratic explanation.
+
+## v0.7 — Interactive Integration
+Selector de explicaciones: Derivada / Integral. Arrastra los extremos amarillos y la tarjeta de subdivisiones horizontalmente; elige izquierda, centro o derecha. La escena usa f(x)=x²/2, intervalo ordenado y hasta 128 rectángulos. La integral exacta y el error se calculan independientemente. Cinco eventos y reproducción de seis segundos. La escena integral tiene su propio reloj y vista fija; la generalización del motor y la cámara quedan pendientes. Cambiar de explicación reinicia su estado.
+
+## v0.8 — Representaciones vinculadas
+Nueva escena Relaciones: función cuadrática y derivada con abscisa compartida, tangente y proyecciones. Arrastra cualquiera de los puntos o usa las flechas del teclado. Las escenas anteriores se conservan. La nueva escena usa cámara y coeficientes fijos; cambiar de escena reinicia su estado. No requiere dependencias adicionales.
+
+## v0.9 — Parametric explanations
+The linked and integral scenes share a typed function catalog with analytic derivatives and antiderivatives. Select quadratic, sine, cubic or exponential via visual cards. Switching preserves the current x or integration interval. Signed Riemann rectangles are supported. The original secant scene remains unchanged; arbitrary expression parsing and a serializable IR are future work.
+
+## v0.10 — Biblioteca local
+Catálogo estático de tres experiencias existentes, búsqueda sin distinción de acentos, categorías, miniaturas SVG y navegación de retorno. La biblioteca es la pantalla inicial; volver a ella desmonta la escena y reinicia su estado al abrirla nuevamente. No incluye almacenamiento de experimentos ni publicación colectiva.
+
+## v0.11 — Algebraic Flowfeel
+Fourth library lesson: linear equations, three presets, pointer drag to the right member, keyboard activation, undo and reset. Operations subtract the constant from both sides and divide both sides by the nonzero coefficient. Restricted to predefined linear equations; no arbitrary expression parser.
+
+## v0.12 — Experimentos
+Guardar variante captura los parámetros actuales de cualquiera de las cuatro escenas. Mis experimentos permite abrir, exportar, importar y eliminar variantes. JSON versionado y validado; almacenamiento local del navegador. Se recupera el estado matemático, no el reloj de reproducción ni los gestos activos. Las miniaturas son esquemáticas. 
+
+## v0.13 — Scene IR
+Open the declarative engine from the library. Three JSON scenes share one SVG renderer. Drag objects or edit JSON and validate before applying. The versioned IR supports points, sampled paths and labels; atomic operations support add/remove/translate/opacity. Observation reports coordinate bounds (not rendered glyph bounds). Legacy lessons remain independent. No general symbolic verification, dependency propagation, animation timeline or AI adapter yet.
+
+## v0.14 — Geometric primitives
+Scene IR v1 remains compatible with previous scenes. Adds segment, infinite line, circle, ellipse, arc, angle marker, cubic Bézier, polygon, region and nested groups. Angles are radians in mathematical coordinates. Group translation applies to descendants; opacity multiplies along ancestry. Groups reject cycles, missing members and multiple parents. Bounds are conservative (null for unbounded lines). Geometry atlas in Scene Lab. Intersections, projections and reactive constraints are not yet implemented. Test: compile src/ir/scene.ts and src/scenes/examples.ts with tsc --strict --target es2022 --module commonjs --outDir to a temporary directory outside the project, then run node scripts/test-geometry.cjs with that absolute directory as argument.
