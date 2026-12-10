@@ -265,3 +265,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.55 — Spectral sequences
 35 parameterized entries using split filtered complexes over F2. Independent differential pairs disappear after their filtration-drop page; one permanent generator remains. Not a general spectral sequence calculator.
+
+### v0.33.56 — Homotopical algebra
+40 parameterized finite-set examples of the model structure with all maps weak equivalences, injections cofibrations and surjections fibrations. Explicit coproduct factorization and diagonal lifting. Not a general model-category engine.
