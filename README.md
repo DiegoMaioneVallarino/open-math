@@ -337,3 +337,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.78 — Arithmetic functions
 40 parameterized scenes: Euler, Möbius, Liouville, divisor counts, von Mangoldt, convolution, inversion and prime-power factorization. Positive integer inputs only; finite visual examples, not formal proofs.
+
+### v0.33.79
+35 sum-product scenes: five set families, seven views, ordered pair frequencies, energies and expansion. Finite positive integer examples, no general sum-product theorem prover.
