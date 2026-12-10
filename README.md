@@ -211,3 +211,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.37 — Numerical analysis
 35 finite numerical experiments: roots, interpolation, quadrature, differences, linear systems and precision.
+
+### v0.33.38 — Category theory
+45 entries: finite maps, schematic categorical diagrams, modular equalizers, pullbacks, coequalizers and compositions. Abstract diagrams are illustrative, not universal-property proofs; their size parameter is unused. Existing UI unchanged.
