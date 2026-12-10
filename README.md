@@ -301,3 +301,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.66 — Multiplication tables
 40 parameterized entries in five families: ordinary products, modular residues, row periods, zero products and residue frequencies. Finite exact integer arithmetic; no general pattern mining yet.
+
+## v0.33.67 — Modular multiplicative groups
+45 parameterized entries: units, inverses, cyclic subgroups, cosets and Cayley tables. Finite examples only.
