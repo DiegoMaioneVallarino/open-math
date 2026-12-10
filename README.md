@@ -268,3 +268,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.56 — Homotopical algebra
 40 parameterized finite-set examples of the model structure with all maps weak equivalences, injections cofibrations and surjections fibrations. Explicit coproduct factorization and diagonal lifting. Not a general model-category engine.
+
+### v0.33.57 — Sheaf theory
+45 parameterized entries: discrete integer-valued function sheaf, restrictions, overlap compatibility, unique gluing, germs and stalks. Finite discrete examples only, not a general sheaf engine.
