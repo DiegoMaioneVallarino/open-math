@@ -154,3 +154,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.18 — Real Analysis
 40 new entries (630 total): finite sequence and series samples, convergence of functions, order, compactness and continuity. These are illustrative finite examples, not formal proofs. Shared generators use discrete stages and fixed axes.
+
+## v0.33.19
+45 escenas de análisis complejo: mapas, holomorfía, contornos, residuos, series y ramificación. Ejemplos numéricos, no pruebas formales.
