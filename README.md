@@ -100,3 +100,6 @@ Deterministic rectangular layout, semantic roles, anchors, collision avoidance, 
 
 ## v0.33 — Manim compiler
 Export canonical scenes and explanation stages to Python from the Manim lab. Install Manim Community and LaTeX separately, then run `manim -pql math_explanation.py MathExplanation`. Example: `scripts/example_manim.py`. Stages are discrete snapshots; no interpolation, camera fitting, or video rendering in browser. Infinite lines are exported as finite segments; group styling is not propagated. Python syntax checked, Manim rendering not tested.
+
+## v0.33.1 — Mathematical Visual Atlas
+25 parametric arithmetic entries, searchable cards, shared canonical scene renderer, integer parameter playback, reset, JSON and static Manim export. The atlas registry is extensible; gestures currently use sliders, not direct manipulation. No formal proof verification or full animated Manim export for atlas entries yet.
