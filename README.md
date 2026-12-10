@@ -61,3 +61,6 @@ Independent numerical 3D mesh and camera engine; SVG projection, orbital pointer
 
 ## v0.20 — Parametric Mathematics
 Declarative arithmetic/trigonometric expressions, bounded domains, curve and surface sampling, torus, Möbius strip, helix and Lissajous curve. Orbital SVG preview, parameter and resolution controls, progressive reveal. No arbitrary code evaluation. Presets only in UI; mesh seams are not welded, no GPU or formal topology verification.
+
+## v0.21
+Vector and scalar field laboratory: finite differences, RK4 trajectories, sampled contours and draggable seeds. Test: compile src/ir/fields.ts with tsc to a CommonJS directory and run scripts/test-fields.cjs with that directory.
