@@ -274,3 +274,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.58 — Algebraic schemes
 45 parameterized entries: finite cyclic spectra, principal opens, localizations, nilradicals and a finite window of Spec Z. No general scheme engine.
+
+### v0.33.59 — Topos theory
+40 parameterized entries: Set classifier, finite chain opens, Heyting implication, excluded middle and restriction. No general topos engine.
