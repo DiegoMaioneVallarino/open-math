@@ -46,3 +46,6 @@ Scene IR v1 remains compatible with previous scenes. Adds segment, infinite line
 Open Álgebra lineal from the library. Drag the two basis endpoints, choose a preset or edit a 2×2 matrix; interpolate from identity and compose rotations. The selected declarative scene is transformed from its original state. Conics and arcs are sampled paths; points and labels retain screen glyph size. Rank is numerical, and interpolation may pass through singular matrices. No general n-dimensional or symbolic matrix engine yet. Fixed conflicting geometry definitions and incompatible example records inherited from v0.14.
 
 Core tests: compile `tsc --strict --target es2022 --module commonjs --outDir /tmp/me015 src/ir/*.ts src/scenes/examples.ts` then run `node scripts/test-geometry.cjs /tmp/me015` and `node scripts/test-linear.cjs /tmp/me015`.
+
+### v0.16 Symbolic Expression Lab
+Árboles con IDs, evaluación real numérica, sustitución, simplificación local y selección de nodos con historial. No es un CAS general; no verifica equivalencias globales ni dominios simbólicos.
