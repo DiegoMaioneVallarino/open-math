@@ -91,3 +91,6 @@ Shared expression model with stable identity, revisioned immutable edits and syn
 
 ## v0.30 — Explanation Composer
 Declarative stages with duration, formula, caption and scene operations. Compiles validated snapshots using the canonical scene IR; deterministic seeking and playback. Example: geometric square of a sum. Transitions are discrete, not interpolated. Core test: `tsc --strict --target es2022 --module commonjs --outDir /tmp/math030 src/ir/explanation.ts` then `node scripts/test-explanation.cjs /tmp/math030/explanation.js`.
+
+## v0.31
+Constraints: normalized orthogonality, segment length, point distance, summed polygon/circle area, atomic guarded operations and interactive perpendicular vectors. Numerical checks, not formal proofs. Polygon area assumes simple polygons.
