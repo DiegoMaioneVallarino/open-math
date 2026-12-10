@@ -193,3 +193,6 @@ Export canonical scenes and explanation stages to Python from the Manim lab. Ins
 
 ### v0.33.31 — Mathematical Statistics
 35 additional scenes: descriptive statistics, regression, estimation, bootstrap and inference. Fixed seeded examples; no general data import or statistical test framework.
+
+## v0.33.32 — Stochastic processes
+35 scenes; Brownian paths, geometric Brownian motion, Poisson arrivals, Markov chains, martingales and OU Euler approximation. Fixed examples; no general SDE solver.
